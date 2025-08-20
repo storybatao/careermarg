@@ -1,0 +1,45 @@
+/* Import Tailwind CSS directives */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Define custom properties for colors and fonts, if needed */
+:root {
+  --primary-blue: #2563EB;
+  --accent-green: #10B981;
+  --light-gray: #F3F4F6;
+  --dark-text: #1F2937;
+}
+
+/* Apply base styles to the body */
+body {
+  font-family: 'Inter', sans-serif; /* Using Inter font as specified */
+  color: var(--dark-text);
+  background-color: #ffffff; /* White background for the body */
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Ensure all elements inherit box-sizing for consistent layout */
+*, *::before, *::after {
+  box-sizing: inherit;
+}
+
+/* Add a smooth scroll behavior for anchor links */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom utility classes (optional, but good for common patterns) */
+.container {
+  @apply mx-auto px-4 sm:px-6 lg:px-8;
+}
+
+.btn-primary {
+  @apply px-6 py-3 bg-blue-600 text-white font-semibold rounded-lg shadow-md hover:bg-blue-700 transition duration-300 ease-in-out;
+}
+
+.btn-secondary {
+  @apply px-6 py-3 bg-gray-200 text-gray-800 font-semibold rounded-lg shadow-md hover:bg-gray-300 transition duration-300 ease-in-out;
+}

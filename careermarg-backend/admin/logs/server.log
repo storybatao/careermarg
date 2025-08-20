@@ -1,0 +1,797 @@
+[2025-07-14T12:07:29.178Z] --- Server started and logger is working ---
+[2025-07-14T12:10:08.979Z] --- Server started and logger is working ---
+[2025-07-14T12:12:13.465Z] --- Server started and logger is working ---
+[2025-07-14T12:27:46.734Z] --- Server started and logger is working ---
+[2025-07-14T12:28:35.594Z] --- Server started and logger is working ---
+[2025-07-14T12:32:39.662Z] --- Server started and logger is working ---
+[2025-07-14T12:35:49.733Z] --- Server started and logger is working ---
+[2025-07-14T12:36:02.130Z] --- Server started and logger is working ---
+[2025-07-14T12:36:43.404Z] --- Server started and logger is working ---
+[2025-07-14T12:39:35.403Z] --- Server started and logger is working ---
+[2025-07-14T12:41:53.443Z] --- Server started and logger is working ---
+[2025-07-14T12:42:07.884Z] --- Server started and logger is working ---
+[2025-07-14T12:49:29.358Z] --- Server started and logger is working ---
+[2025-07-14T12:55:11.281Z] --- Server started and logger is working ---
+[2025-07-16T07:38:58.508Z] --- Server started and logger is working ---
+[2025-07-16T07:39:25.914Z] --- Register route hit ---
+[2025-07-16T07:39:25.916Z] [Auth] Register attempt for email: youthyapagroup@gmail.com
+[2025-07-16T07:39:31.088Z] --- Register route hit ---
+[2025-07-16T07:39:31.118Z] [Auth] Register attempt for email: youthyapagroup@gmail.com
+[2025-07-16T07:39:31.187Z] --- Register route hit ---
+[2025-07-16T07:39:31.232Z] [Auth] Register attempt for email: youthyapagroup@gmail.com
+[2025-07-16T07:39:36.477Z] --- Register route hit ---
+[2025-07-16T07:39:36.537Z] [Auth] Register attempt for email: youthyapagroup@gmail.com
+[2025-07-16T07:39:58.469Z] [Auth] Login attempt for email: youthyapagroup@gmail.com
+[2025-07-16T07:40:08.497Z] [Auth] Login error: MongooseError: Operation `users.findOne()` buffering timed out after 10000ms
+[2025-07-16T07:40:31.589Z] [Auth] Login attempt for email: youthyapagroup@gmail.com
+[2025-07-16T07:40:41.603Z] [Auth] Login error: MongooseError: Operation `users.findOne()` buffering timed out after 10000ms
+[2025-07-16T07:56:18.759Z] [Auth] Login attempt for email: youthyapagroup@gmail.com
+[2025-07-16T07:56:28.779Z] [Auth] Login error: MongooseError: Operation `users.findOne()` buffering timed out after 10000ms
+[2025-07-16T07:57:27.584Z] --- Server started and logger is working ---
+[2025-07-16T08:00:04.855Z] --- Server started and logger is working ---
+[2025-07-16T08:00:17.651Z] [Auth] Login attempt for email: youthyapagroup@gmail.com
+[2025-07-16T08:00:17.737Z] [Auth] Stored hash for youthyapagroup@gmail.com: $2b$10$mE9zc4iEFafCP7OBKpeyK.4kps7D80znPWSi.9b0GdPe1y5zl6y1m
+[2025-07-16T08:00:17.794Z] [Auth] Incoming password: 1234abCD#
+[2025-07-16T08:00:18.311Z] [Auth] bcrypt.compare result for youthyapagroup@gmail.com: true
+[2025-07-16T08:00:18.328Z] [Auth] User logged in successfully: youthyapagroup@gmail.com
+[2025-07-16T08:00:18.328Z] [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODcyNTUzNzBlZGUxNTBkOGI3MjZjODAiLCJlbWFpbCI6InlvdXRoeWFwYWdyb3VwQGdtYWlsLmNvbSIsInN1YnNjcmlwdGlvblN0YXR1cyI6ImZyZWUiLCJpYXQiOjE3NTI2NTI4MTgsImV4cCI6MTc1MjY1NjQxOH0.19qomByiplNgFViK6oskooCAT1KsHMpkMY5eOKk-I_8
+[2025-07-16T08:00:51.297Z] --- Register route hit ---
+[2025-07-16T08:00:51.318Z] [Auth] Register attempt for email: myname@gmail.com
+[2025-07-16T08:03:06.367Z] [Auth] Login attempt for email: myname@gmail.com
+[2025-07-16T08:03:06.431Z] [Auth] Login failed: User not found for email myname@gmail.com.
+[2025-07-16T08:03:11.051Z] [Auth] Login attempt for email: youthyapagroup@gmail.com
+[2025-07-16T08:03:11.108Z] [Auth] Stored hash for youthyapagroup@gmail.com: $2b$10$mE9zc4iEFafCP7OBKpeyK.4kps7D80znPWSi.9b0GdPe1y5zl6y1m
+[2025-07-16T08:03:11.116Z] [Auth] Incoming password: 1234abCD#
+[2025-07-16T08:03:11.443Z] [Auth] bcrypt.compare result for youthyapagroup@gmail.com: true
+[2025-07-16T08:03:11.450Z] [Auth] User logged in successfully: youthyapagroup@gmail.com
+[2025-07-16T08:03:11.451Z] [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODcyNTUzNzBlZGUxNTBkOGI3MjZjODAiLCJlbWFpbCI6InlvdXRoeWFwYWdyb3VwQGdtYWlsLmNvbSIsInN1YnNjcmlwdGlvblN0YXR1cyI6ImZyZWUiLCJpYXQiOjE3NTI2NTI5OTEsImV4cCI6MTc1MjY1NjU5MX0.8EV4paoD45h808jqqftrDNzUU99sa2vPuWmXBGrdpcs
+[2025-07-16T08:11:21.280Z] --- Register route hit ---
+[2025-07-16T08:11:21.298Z] [Auth] Register attempt for email: youthyapagroup@gmail.com
+[2025-07-16T08:23:27.700Z] --- Register route hit ---
+[2025-07-16T08:23:27.734Z] [Auth] Register attempt for email: youthyapagroup@gmail.com
+[2025-07-16T08:23:27.841Z] [Auth] Registration failed: User with email youthyapagroup@gmail.com already exists.
+[2025-07-16T08:23:38.644Z] --- Register route hit ---
+[2025-07-16T08:23:38.645Z] [Auth] Register attempt for email: maikyakaru@gmail.com
+[2025-07-16T08:23:39.041Z] [Auth] User registered successfully: maikyakaru@gmail.com
+[2025-07-16T08:23:39.043Z] [Auth] New user object: {"name":"Ankita Singh","email":"maikyakaru@gmail.com","password":"$2b$10$yIhhXjyon6v3omQrsAI9eebckYZPM921xaBpn61TkLVn7qAHz0YOy","subscriptionStatus":"free","_id":"6877618a4249febf63de6729","createdAt":"2025-07-16T08:23:38.711Z","updatedAt":"2025-07-16T08:23:38.711Z","__v":0}
+[2025-07-16T08:23:39.048Z] [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NjE4YTQyNDlmZWJmNjNkZTY3MjkiLCJlbWFpbCI6Im1haWt5YWthcnVAZ21haWwuY29tIiwibmFtZSI6IkFua2l0YSBTaW5naCIsInN1YnNjcmlwdGlvblN0YXR1cyI6ImZyZWUiLCJpYXQiOjE3NTI2NTQyMTksImV4cCI6MTc1MjY1NzgxOX0.j0Xa1_kBXVmz_lsSQFPEhDGaiSObJcH3kpV82uhQYrA
+[2025-07-16T08:24:23.505Z] [Auth] Login attempt for email: maikyakaru@gmail.com
+[2025-07-16T08:24:23.583Z] [Auth] Stored hash for maikyakaru@gmail.com: $2b$10$yIhhXjyon6v3omQrsAI9eebckYZPM921xaBpn61TkLVn7qAHz0YOy
+[2025-07-16T08:24:23.585Z] [Auth] Incoming password: 1234abCD#
+[2025-07-16T08:24:23.842Z] [Auth] bcrypt.compare result for maikyakaru@gmail.com: true
+[2025-07-16T08:24:23.847Z] [Auth] User logged in successfully: maikyakaru@gmail.com
+[2025-07-16T08:24:23.847Z] [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NjE4YTQyNDlmZWJmNjNkZTY3MjkiLCJlbWFpbCI6Im1haWt5YWthcnVAZ21haWwuY29tIiwibmFtZSI6IkFua2l0YSBTaW5naCIsInN1YnNjcmlwdGlvblN0YXR1cyI6ImZyZWUiLCJpYXQiOjE3NTI2NTQyNjMsImV4cCI6MTc1MjY1Nzg2M30.p-PCF6q82NFPUrO-topqDHGVdVoW9bWWGTVzCW8x0_g
+[2025-07-16T08:24:49.140Z] [Auth] Login attempt for email: maikyakaru@gmail.com
+[2025-07-16T08:24:49.244Z] [Auth] Stored hash for maikyakaru@gmail.com: $2b$10$yIhhXjyon6v3omQrsAI9eebckYZPM921xaBpn61TkLVn7qAHz0YOy
+[2025-07-16T08:24:49.400Z] [Auth] Incoming password: 1234abCD#
+[2025-07-16T08:24:51.260Z] [Auth] bcrypt.compare result for maikyakaru@gmail.com: true
+[2025-07-16T08:24:51.449Z] [Auth] User logged in successfully: maikyakaru@gmail.com
+[2025-07-16T08:24:51.606Z] [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NjE4YTQyNDlmZWJmNjNkZTY3MjkiLCJlbWFpbCI6Im1haWt5YWthcnVAZ21haWwuY29tIiwibmFtZSI6IkFua2l0YSBTaW5naCIsInN1YnNjcmlwdGlvblN0YXR1cyI6ImZyZWUiLCJpYXQiOjE3NTI2NTQyOTEsImV4cCI6MTc1MjY1Nzg5MX0.KjKb-qdg_FKcixNP7GpKklkiG-geDMe5ctoRfxEje0E
+[2025-07-16T08:58:02.205Z] --- Server started and logger is working ---
+[2025-07-16T09:01:52.030Z] --- Server started and logger is working ---
+[2025-07-16T09:04:50.059Z] --- Register route hit ---
+[2025-07-16T09:04:50.062Z] [Auth] Register attempt for email: lulu@gmail.com
+[2025-07-16T09:04:50.397Z] [Auth] User registered successfully: lulu@gmail.com
+[2025-07-16T09:04:50.398Z] [Auth] New user object: {"name":"Pankaj Sharma","email":"lulu@gmail.com","password":"$2b$10$CV8AWRNMFGT438qh53E8BOV4l1YzHOT/PaVdvnLbzRK8x2hpOgcJC","subscriptionStatus":"free","_id":"68776b32be7e3eb279f9b2db","createdAt":"2025-07-16T09:04:50.157Z","updatedAt":"2025-07-16T09:04:50.157Z","__v":0}
+[2025-07-16T09:04:50.406Z] [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmIzMmJlN2UzZWIyNzlmOWIyZGIiLCJlbWFpbCI6Imx1bHVAZ21haWwuY29tIiwibmFtZSI6IlBhbmthaiBTaGFybWEiLCJzdWJzY3JpcHRpb25TdGF0dXMiOiJmcmVlIiwiaWF0IjoxNzUyNjU2NjkwLCJleHAiOjE3NTI2NjAyOTB9.0aQ_DVB-ueoovRETmnUNghAwSaW9qV2dNq9PtxcuRic
+[2025-07-16T09:06:35.182Z] --- Register route hit ---
+[2025-07-16T09:06:35.347Z] [Auth] Register attempt for email: shashanksingh8707@gmail.com
+[2025-07-16T09:06:36.292Z] [Auth] User registered successfully: shashanksingh8707@gmail.com
+[2025-07-16T09:06:36.294Z] [Auth] New user object: {"name":"Shashank Singh","email":"shashanksingh8707@gmail.com","password":"$2b$10$iZmG8zGmuy3WIrBjfUdPCuSFH/0yhqdQJzuSMrgAz2EgiexFLdVRW","subscriptionStatus":"free","_id":"68776b9bbe7e3eb279f9b2e0","createdAt":"2025-07-16T09:06:35.424Z","updatedAt":"2025-07-16T09:06:35.424Z","__v":0}
+[2025-07-16T09:06:36.509Z] [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmI5YmJlN2UzZWIyNzlmOWIyZTAiLCJlbWFpbCI6InNoYXNoYW5rc2luZ2g4NzA3QGdtYWlsLmNvbSIsIm5hbWUiOiJTaGFzaGFuayBTaW5naCIsInN1YnNjcmlwdGlvblN0YXR1cyI6ImZyZWUiLCJpYXQiOjE3NTI2NTY3OTYsImV4cCI6MTc1MjY2MDM5Nn0.UleJkqj-M8w5fsLI_abcuGT7RUTeXV-JJJD6c8x2RLc
+[2025-07-16T09:11:13.867Z] [Auth] Login attempt for email: shashanksingh8707@gmail.com
+[2025-07-16T09:11:13.911Z] [Auth] Stored hash for shashanksingh8707@gmail.com: $2b$10$OsYz.CCfRtyvjBz2FOPsm.10.uep8JqPz9lXbq6zSRJrEkCPxaGq.
+[2025-07-16T09:11:13.915Z] [Auth] Incoming password: 1234abCD#
+[2025-07-16T09:11:14.169Z] [Auth] bcrypt.compare result for shashanksingh8707@gmail.com: false
+[2025-07-16T09:11:14.170Z] [Auth] Login failed: Incorrect password for email shashanksingh8707@gmail.com.
+[2025-07-16T09:11:24.118Z] [Auth] Login attempt for email: shashanksingh8707@gmail.com
+[2025-07-16T09:11:24.166Z] [Auth] Stored hash for shashanksingh8707@gmail.com: $2b$10$OsYz.CCfRtyvjBz2FOPsm.10.uep8JqPz9lXbq6zSRJrEkCPxaGq.
+[2025-07-16T09:11:24.168Z] [Auth] Incoming password: 8707abCD#
+[2025-07-16T09:11:24.553Z] [Auth] bcrypt.compare result for shashanksingh8707@gmail.com: true
+[2025-07-16T09:11:24.558Z] [Auth] User logged in successfully: shashanksingh8707@gmail.com
+[2025-07-16T09:11:24.559Z] [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmI5YmJlN2UzZWIyNzlmOWIyZTAiLCJlbWFpbCI6InNoYXNoYW5rc2luZ2g4NzA3QGdtYWlsLmNvbSIsIm5hbWUiOiJTaGFzaGFuayBTaW5naCIsInN1YnNjcmlwdGlvblN0YXR1cyI6ImZyZWUiLCJpYXQiOjE3NTI2NTcwODQsImV4cCI6MTc1MjY2MDY4NH0.equfl3WWxTYORGEm7sqYueq7ao0niJ9ZeI33M92Hks4
+[2025-07-16T09:42:10.645Z] --- Server started and logger is working ---
+[2025-07-16T11:32:35.383Z] --- Server started and logger is working ---
+[2025-07-16T11:50:30.692Z] --- Server started and logger is working ---
+2025-07-16T12:19:48.390Z: --- Server started and logger is working ---
+2025-07-16T12:25:50.684Z: --- Server started and logger is working ---
+2025-07-16T12:28:19.225Z: [Auth] Login attempt for email: shashanksingh8707@gmail.com
+2025-07-16T12:28:19.305Z: [Auth] Stored hash for shashanksingh8707@gmail.com: $2b$10$OsYz.CCfRtyvjBz2FOPsm.10.uep8JqPz9lXbq6zSRJrEkCPxaGq.
+2025-07-16T12:28:19.306Z: [Auth] Incoming password: 1234abCD#
+2025-07-16T12:28:19.574Z: [Auth] bcrypt.compare result for shashanksingh8707@gmail.com: false
+2025-07-16T12:28:19.575Z: [Auth] Login failed: Incorrect password for email shashanksingh8707@gmail.com.
+2025-07-16T12:28:26.522Z: [Auth] Login attempt for email: shashanksingh8707@gmail.com
+2025-07-16T12:28:26.581Z: [Auth] Stored hash for shashanksingh8707@gmail.com: $2b$10$OsYz.CCfRtyvjBz2FOPsm.10.uep8JqPz9lXbq6zSRJrEkCPxaGq.
+2025-07-16T12:28:26.582Z: [Auth] Incoming password: 8707abCD#
+2025-07-16T12:28:26.797Z: [Auth] bcrypt.compare result for shashanksingh8707@gmail.com: true
+2025-07-16T12:28:26.805Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmI5YmJlN2UzZWIyNzlmOWIyZTAiLCJlbWFpbCI6InNoYXNoYW5rc2luZ2g4NzA3QGdtYWlsLmNvbSIsIm5hbWUiOiJTaGFzaGFuayBTaW5naCIsInN1YnNjcmlwdGlvblN0YXR1cyI6ImZyZWUiLCJyb2xlIjoidXNlciIsImlhdCI6MTc1MjY2ODkwNiwiZXhwIjoxNzUyNjcyNTA2fQ.pbYexhk5ZiDRE6hDbzEUkAHvigDhNkRJHFXU-eFiTGY
+2025-07-16T12:28:26.805Z: [Auth] User logged in successfully: shashanksingh8707@gmail.com
+2025-07-16T12:31:20.402Z: [Auth] Login attempt for email: lulu@gmail.com
+2025-07-16T12:31:20.462Z: [Auth] Stored hash for lulu@gmail.com: $2b$10$CV8AWRNMFGT438qh53E8BOV4l1YzHOT/PaVdvnLbzRK8x2hpOgcJC
+2025-07-16T12:31:20.462Z: [Auth] Incoming password: 1234abCD#
+2025-07-16T12:31:20.653Z: [Auth] bcrypt.compare result for lulu@gmail.com: true
+2025-07-16T12:31:20.656Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmIzMmJlN2UzZWIyNzlmOWIyZGIiLCJlbWFpbCI6Imx1bHVAZ21haWwuY29tIiwibmFtZSI6IlBhbmthaiBTaGFybWEiLCJzdWJzY3JpcHRpb25TdGF0dXMiOiJmcmVlIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NTI2NjkwODAsImV4cCI6MTc1MjY3MjY4MH0.NsVHx6XFRkNpVVtmfdW0SZAJ5UcdYI4TYwV1reeqGTg
+2025-07-16T12:31:20.656Z: [Auth] User logged in successfully: lulu@gmail.com
+2025-07-16T12:36:52.845Z: [Auth] Login attempt for email: lulu@gmail.com
+2025-07-16T12:36:52.885Z: [Auth] Stored hash for lulu@gmail.com: $2b$10$CV8AWRNMFGT438qh53E8BOV4l1YzHOT/PaVdvnLbzRK8x2hpOgcJC
+2025-07-16T12:36:52.886Z: [Auth] Incoming password: 1234abCD#
+2025-07-16T12:36:53.073Z: [Auth] bcrypt.compare result for lulu@gmail.com: true
+2025-07-16T12:36:53.075Z: [Auth] User logged in successfully: lulu@gmail.com
+2025-07-16T12:36:53.076Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmIzMmJlN2UzZWIyNzlmOWIyZGIiLCJlbWFpbCI6Imx1bHVAZ21haWwuY29tIiwibmFtZSI6IlBhbmthaiBTaGFybWEiLCJzdWJzY3JpcHRpb25TdGF0dXMiOiJmcmVlIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NTI2Njk0MTMsImV4cCI6MTc1MjY3MzAxM30.H1OQbfaOiP1pkwWMeh0sP1EX595BMfukIVhRygnwGbE
+2025-07-16T12:37:19.756Z: --- Server started and logger is working ---
+2025-07-16T12:44:22.663Z: --- Server started and logger is working ---
+2025-07-16T15:46:00.769Z: [Auth] Login attempt for email: lulu@gmail.com
+2025-07-16T15:46:01.119Z: [Auth] Stored hash for lulu@gmail.com: $2b$10$CV8AWRNMFGT438qh53E8BOV4l1YzHOT/PaVdvnLbzRK8x2hpOgcJC
+2025-07-16T15:46:01.120Z: [Auth] Incoming password: 1234abCD#
+2025-07-16T15:46:01.293Z: [Auth] bcrypt.compare result for lulu@gmail.com: true
+2025-07-16T15:46:01.300Z: [Auth] User logged in successfully: lulu@gmail.com
+2025-07-16T15:46:01.300Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmIzMmJlN2UzZWIyNzlmOWIyZGIiLCJlbWFpbCI6Imx1bHVAZ21haWwuY29tIiwibmFtZSI6IlBhbmthaiBTaGFybWEiLCJzdWJzY3JpcHRpb25TdGF0dXMiOiJmcmVlIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NTI2ODA3NjEsImV4cCI6MTc1MjY4NDM2MX0.QPiGLAJx5FvVN4l9cLfIrMM3KklVelVRpgpYDWIwN1E
+2025-07-16T15:57:39.932Z: [Auth] Login attempt for email: jiobeta786@gmail.com
+2025-07-16T15:57:39.975Z: [Auth] Stored hash for jiobeta786@gmail.com: $2b$10$pIfb9Ly2lwKiZCvLUArMAe.c6aO.DxhrjPoZJaj2t7CMYH0.N0zia
+2025-07-16T15:57:39.976Z: [Auth] Incoming password: 1234abCD#
+2025-07-16T15:57:40.168Z: [Auth] bcrypt.compare result for jiobeta786@gmail.com: true
+2025-07-16T15:57:40.173Z: [Auth] User logged in successfully: jiobeta786@gmail.com
+2025-07-16T15:57:40.173Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc0ZTZiNTBlZGUxNTBkOGI3MjZjYTQiLCJlbWFpbCI6Imppb2JldGE3ODZAZ21haWwuY29tIiwic3Vic2NyaXB0aW9uU3RhdHVzIjoiZnJlZSIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzUyNjgxNDYwLCJleHAiOjE3NTI2ODUwNjB9.aRaGXoKgmh9E88QCB-oliVpVSbxaNBdLCTHL1xAzRfc
+2025-07-16T16:05:40.113Z: [Auth] Login attempt for email: shashanksingh8707@gmail.com
+2025-07-16T16:05:40.151Z: [Auth] Stored hash for shashanksingh8707@gmail.com: $2b$10$OsYz.CCfRtyvjBz2FOPsm.10.uep8JqPz9lXbq6zSRJrEkCPxaGq.
+2025-07-16T16:05:40.152Z: [Auth] Incoming password: 8707abCD#
+2025-07-16T16:05:40.344Z: [Auth] bcrypt.compare result for shashanksingh8707@gmail.com: true
+2025-07-16T16:05:40.347Z: [Auth] User logged in successfully: shashanksingh8707@gmail.com
+2025-07-16T16:05:40.347Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmI5YmJlN2UzZWIyNzlmOWIyZTAiLCJlbWFpbCI6InNoYXNoYW5rc2luZ2g4NzA3QGdtYWlsLmNvbSIsIm5hbWUiOiJTaGFzaGFuayBTaW5naCIsInN1YnNjcmlwdGlvblN0YXR1cyI6ImZyZWUiLCJyb2xlIjoidXNlciIsImlhdCI6MTc1MjY4MTk0MCwiZXhwIjoxNzUyNjg1NTQwfQ._sxa5oKyqihzc-ddQMdAy7P49ZucDswWyBqdTQDYU-4
+2025-07-16T16:06:41.852Z: [Auth] Login attempt for email: jiobeta786@gmail.com
+2025-07-16T16:06:41.892Z: [Auth] Stored hash for jiobeta786@gmail.com: $2b$10$pIfb9Ly2lwKiZCvLUArMAe.c6aO.DxhrjPoZJaj2t7CMYH0.N0zia
+2025-07-16T16:06:41.892Z: [Auth] Incoming password: 1234abCD#
+2025-07-16T16:06:42.073Z: [Auth] bcrypt.compare result for jiobeta786@gmail.com: true
+2025-07-16T16:06:42.076Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc0ZTZiNTBlZGUxNTBkOGI3MjZjYTQiLCJlbWFpbCI6Imppb2JldGE3ODZAZ21haWwuY29tIiwic3Vic2NyaXB0aW9uU3RhdHVzIjoiZnJlZSIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzUyNjgyMDAyLCJleHAiOjE3NTI2ODU2MDJ9.67zis_7tSEgx0o-2OhLQ9_uUEQc_7qqSvMfqnud_CQ4
+2025-07-16T16:06:42.076Z: [Auth] User logged in successfully: jiobeta786@gmail.com
+2025-07-16T16:06:58.803Z: [Auth] Login attempt for email: shashanksingh8707@gmail.com
+2025-07-16T16:06:58.842Z: [Auth] Stored hash for shashanksingh8707@gmail.com: $2b$10$OsYz.CCfRtyvjBz2FOPsm.10.uep8JqPz9lXbq6zSRJrEkCPxaGq.
+2025-07-16T16:06:58.843Z: [Auth] Incoming password: 8707abCD#
+2025-07-16T16:06:59.035Z: [Auth] bcrypt.compare result for shashanksingh8707@gmail.com: true
+2025-07-16T16:06:59.038Z: [Auth] User logged in successfully: shashanksingh8707@gmail.com
+2025-07-16T16:06:59.038Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmI5YmJlN2UzZWIyNzlmOWIyZTAiLCJlbWFpbCI6InNoYXNoYW5rc2luZ2g4NzA3QGdtYWlsLmNvbSIsIm5hbWUiOiJTaGFzaGFuayBTaW5naCIsInN1YnNjcmlwdGlvblN0YXR1cyI6ImZyZWUiLCJyb2xlIjoidXNlciIsImlhdCI6MTc1MjY4MjAxOSwiZXhwIjoxNzUyNjg1NjE5fQ.dRUbJ-Ggjn7ejpPEWcxtQn_97qLMRSPOVXelFgE5RvQ
+2025-07-16T16:22:10.702Z: --- Server started and logger is working ---
+2025-07-16T16:41:31.014Z: --- Server started and logger is working ---
+2025-07-16T16:50:33.672Z: [Auth] Login attempt for email: shashanksingh8707@gmail.com
+2025-07-16T16:50:33.767Z: [Auth] Stored hash for shashanksingh8707@gmail.com: $2b$10$OsYz.CCfRtyvjBz2FOPsm.10.uep8JqPz9lXbq6zSRJrEkCPxaGq.
+2025-07-16T16:50:33.770Z: [Auth] Incoming password: 8707abCD#
+2025-07-16T16:50:36.284Z: [Auth] bcrypt.compare result for shashanksingh8707@gmail.com: true
+2025-07-16T16:50:36.338Z: [Auth] User logged in successfully: shashanksingh8707@gmail.com, ID: 68776b9bbe7e3eb279f9b2e0
+2025-07-16T16:50:36.339Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmI5YmJlN2UzZWIyNzlmOWIyZTAiLCJlbWFpbCI6InNoYXNoYW5rc2luZ2g4NzA3QGdtYWlsLmNvbSIsIm5hbWUiOiJTaGFzaGFuayBTaW5naCIsInN1YnNjcmlwdGlvblN0YXR1cyI6ImZyZWUiLCJyb2xlIjoidXNlciIsImlhdCI6MTc1MjY4NDYzNiwiZXhwIjoxNzUyNzcxMDM2fQ.baYco5N_g5BE-tjVrd-EteaOeLJetcrHZMiNGpBJj_U
+2025-07-16T17:06:53.688Z: [Auth] Login attempt for email: shashanksingh8707@gmail.com
+2025-07-16T17:06:53.729Z: [Auth] Stored hash for shashanksingh8707@gmail.com: $2b$10$OsYz.CCfRtyvjBz2FOPsm.10.uep8JqPz9lXbq6zSRJrEkCPxaGq.
+2025-07-16T17:06:53.730Z: [Auth] Incoming password: 8707abCD#
+2025-07-16T17:06:53.844Z: [Auth] bcrypt.compare result for shashanksingh8707@gmail.com: true
+2025-07-16T17:06:53.847Z: [Auth] User logged in successfully: shashanksingh8707@gmail.com, ID: 68776b9bbe7e3eb279f9b2e0
+2025-07-16T17:06:53.847Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmI5YmJlN2UzZWIyNzlmOWIyZTAiLCJlbWFpbCI6InNoYXNoYW5rc2luZ2g4NzA3QGdtYWlsLmNvbSIsIm5hbWUiOiJTaGFzaGFuayBTaW5naCIsInN1YnNjcmlwdGlvblN0YXR1cyI6ImZyZWUiLCJyb2xlIjoidXNlciIsImlhdCI6MTc1MjY4NTYxMywiZXhwIjoxNzUyNzcyMDEzfQ.PAxXxQ9Bqp73wDj9eqf1rKXNY_GzFacDtclQbIzEjuI
+2025-07-16T17:07:18.687Z: [Auth] Login attempt for email: lulu@gmail.com
+2025-07-16T17:07:18.727Z: [Auth] Incoming password: 1234abCD#
+2025-07-16T17:07:18.727Z: [Auth] Stored hash for lulu@gmail.com: $2b$10$CV8AWRNMFGT438qh53E8BOV4l1YzHOT/PaVdvnLbzRK8x2hpOgcJC
+2025-07-16T17:07:18.847Z: [Auth] bcrypt.compare result for lulu@gmail.com: true
+2025-07-16T17:07:18.849Z: [Auth] User logged in successfully: lulu@gmail.com, ID: 68776b32be7e3eb279f9b2db
+2025-07-16T17:07:18.849Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmIzMmJlN2UzZWIyNzlmOWIyZGIiLCJlbWFpbCI6Imx1bHVAZ21haWwuY29tIiwibmFtZSI6IlBhbmthaiBTaGFybWEiLCJzdWJzY3JpcHRpb25TdGF0dXMiOiJmcmVlIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NTI2ODU2MzgsImV4cCI6MTc1Mjc3MjAzOH0.4X6J_XksdOkjeDWYMaK2MDU7Sc4P2sTbJm7uJjWRgEs
+2025-07-16T17:08:14.027Z: [Auth] Login attempt for email: shashanksingh8707@gmail.com
+2025-07-16T17:08:14.065Z: [Auth] Stored hash for shashanksingh8707@gmail.com: $2b$10$OsYz.CCfRtyvjBz2FOPsm.10.uep8JqPz9lXbq6zSRJrEkCPxaGq.
+2025-07-16T17:08:14.066Z: [Auth] Incoming password: 8707abCD#
+2025-07-16T17:08:14.177Z: [Auth] bcrypt.compare result for shashanksingh8707@gmail.com: true
+2025-07-16T17:08:14.179Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmI5YmJlN2UzZWIyNzlmOWIyZTAiLCJlbWFpbCI6InNoYXNoYW5rc2luZ2g4NzA3QGdtYWlsLmNvbSIsIm5hbWUiOiJTaGFzaGFuayBTaW5naCIsInN1YnNjcmlwdGlvblN0YXR1cyI6ImZyZWUiLCJyb2xlIjoidXNlciIsImlhdCI6MTc1MjY4NTY5NCwiZXhwIjoxNzUyNzcyMDk0fQ.kXPHUcyaCrM0YSQ_6Mzll0nz6GeZUSqBBgRcjerkLa0
+2025-07-16T17:08:14.179Z: [Auth] User logged in successfully: shashanksingh8707@gmail.com, ID: 68776b9bbe7e3eb279f9b2e0
+2025-07-16T17:21:13.057Z: [Auth] Login attempt for email: shashanksingh8707@gmail.com
+2025-07-16T17:21:13.105Z: [Auth] Stored hash for shashanksingh8707@gmail.com: $2b$10$OsYz.CCfRtyvjBz2FOPsm.10.uep8JqPz9lXbq6zSRJrEkCPxaGq.
+2025-07-16T17:21:13.106Z: [Auth] Incoming password: 8707abCD#
+2025-07-16T17:21:13.249Z: [Auth] bcrypt.compare result for shashanksingh8707@gmail.com: true
+2025-07-16T17:21:13.251Z: [Auth] User logged in successfully: shashanksingh8707@gmail.com, ID: 68776b9bbe7e3eb279f9b2e0
+2025-07-16T17:21:13.251Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmI5YmJlN2UzZWIyNzlmOWIyZTAiLCJlbWFpbCI6InNoYXNoYW5rc2luZ2g4NzA3QGdtYWlsLmNvbSIsIm5hbWUiOiJTaGFzaGFuayBTaW5naCIsInN1YnNjcmlwdGlvblN0YXR1cyI6ImZyZWUiLCJyb2xlIjoidXNlciIsImlhdCI6MTc1MjY4NjQ3MywiZXhwIjoxNzUyNzcyODczfQ.7vOFDgOrYJ6Sw4h0lPh2wI9qgEbbTfgXi5-RbNI_Ve0
+2025-07-16T17:22:03.308Z: --- Server started and logger is working ---
+2025-07-16T17:26:46.728Z: --- Server started and logger is working ---
+2025-07-16T17:29:09.175Z: [Auth] Login attempt for email: shashanksingh8707@gmail.com
+2025-07-16T17:29:09.234Z: [Auth] Stored hash for shashanksingh8707@gmail.com: $2b$10$OsYz.CCfRtyvjBz2FOPsm.10.uep8JqPz9lXbq6zSRJrEkCPxaGq.
+2025-07-16T17:29:09.234Z: [Auth] Incoming password: 8707abCD#
+2025-07-16T17:29:09.410Z: [Auth] bcrypt.compare result for shashanksingh8707@gmail.com: true
+2025-07-16T17:29:09.417Z: [Auth] User logged in successfully: shashanksingh8707@gmail.com, ID: 68776b9bbe7e3eb279f9b2e0
+2025-07-16T17:29:09.417Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmI5YmJlN2UzZWIyNzlmOWIyZTAiLCJlbWFpbCI6InNoYXNoYW5rc2luZ2g4NzA3QGdtYWlsLmNvbSIsIm5hbWUiOiJTaGFzaGFuayBTaW5naCIsInN1YnNjcmlwdGlvblN0YXR1cyI6ImZyZWUiLCJyb2xlIjoidXNlciIsImlhdCI6MTc1MjY4Njk0OSwiZXhwIjoxNzUyNzczMzQ5fQ.kNMtgojql6sbBDOZcZihj5a93dUT-BgIvN2yC2x3To8
+2025-07-16T17:35:09.909Z: [Auth] Login attempt for email: lulu@gmail.com
+2025-07-16T17:35:09.951Z: [Auth] Stored hash for lulu@gmail.com: $2b$10$CV8AWRNMFGT438qh53E8BOV4l1YzHOT/PaVdvnLbzRK8x2hpOgcJC
+2025-07-16T17:35:09.952Z: [Auth] Incoming password: 1234abCD#
+2025-07-16T17:35:10.069Z: [Auth] bcrypt.compare result for lulu@gmail.com: true
+2025-07-16T17:35:10.071Z: [Auth] User logged in successfully: lulu@gmail.com, ID: 68776b32be7e3eb279f9b2db
+2025-07-16T17:35:10.071Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmIzMmJlN2UzZWIyNzlmOWIyZGIiLCJlbWFpbCI6Imx1bHVAZ21haWwuY29tIiwibmFtZSI6IlBhbmthaiBTaGFybWEiLCJzdWJzY3JpcHRpb25TdGF0dXMiOiJmcmVlIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NTI2ODczMTAsImV4cCI6MTc1Mjc3MzcxMH0.aXUEqwjNR7Wens-Z95I9SUuzY73gnALXWfIX83q_nHY
+2025-07-16T17:45:21.511Z: [Auth] Login attempt for email: shashanksingh8707@gmail.com
+2025-07-16T17:45:21.555Z: [Auth] Stored hash for shashanksingh8707@gmail.com: $2b$10$OsYz.CCfRtyvjBz2FOPsm.10.uep8JqPz9lXbq6zSRJrEkCPxaGq.
+2025-07-16T17:45:21.556Z: [Auth] Incoming password: 8707abCD#
+2025-07-16T17:45:21.732Z: [Auth] bcrypt.compare result for shashanksingh8707@gmail.com: true
+2025-07-16T17:45:21.737Z: [Auth] User logged in successfully: shashanksingh8707@gmail.com, ID: 68776b9bbe7e3eb279f9b2e0
+2025-07-16T17:45:21.737Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmI5YmJlN2UzZWIyNzlmOWIyZTAiLCJlbWFpbCI6InNoYXNoYW5rc2luZ2g4NzA3QGdtYWlsLmNvbSIsIm5hbWUiOiJTaGFzaGFuayBTaW5naCIsInN1YnNjcmlwdGlvblN0YXR1cyI6ImZyZWUiLCJyb2xlIjoidXNlciIsImlhdCI6MTc1MjY4NzkyMSwiZXhwIjoxNzUyNzc0MzIxfQ.ky2aOxDqFMMkfddnofZDmXzh9-0GGAOVcnrB5In_l4c
+2025-07-16T17:46:05.254Z: [Auth] Login attempt for email: lulu@gmail.com
+2025-07-16T17:46:05.298Z: [Auth] Stored hash for lulu@gmail.com: $2b$10$CV8AWRNMFGT438qh53E8BOV4l1YzHOT/PaVdvnLbzRK8x2hpOgcJC
+2025-07-16T17:46:05.298Z: [Auth] Incoming password: 1234abCD#
+2025-07-16T17:46:05.410Z: [Auth] bcrypt.compare result for lulu@gmail.com: true
+2025-07-16T17:46:05.412Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmIzMmJlN2UzZWIyNzlmOWIyZGIiLCJlbWFpbCI6Imx1bHVAZ21haWwuY29tIiwibmFtZSI6IlBhbmthaiBTaGFybWEiLCJzdWJzY3JpcHRpb25TdGF0dXMiOiJmcmVlIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NTI2ODc5NjUsImV4cCI6MTc1Mjc3NDM2NX0.xqUj7PrISILN7YwELUVULSiC5cc-zUH7NPYugS61pPc
+2025-07-16T17:46:05.412Z: [Auth] User logged in successfully: lulu@gmail.com, ID: 68776b32be7e3eb279f9b2db
+2025-07-20T07:44:47.110Z: --- Server started and logger is working ---
+2025-07-20T07:45:30.061Z: --- Server started and logger is working ---
+2025-07-20T07:46:32.766Z: [Auth] Login attempt for email: lulu@gmail.com
+2025-07-20T07:46:42.842Z: [Auth] Login error: MongooseError: Operation `users.findOne()` buffering timed out after 10000ms
+2025-07-20T07:47:08.891Z: --- Server started and logger is working ---
+2025-07-20T07:51:15.954Z: --- Server started and logger is working ---
+2025-07-20T07:52:03.936Z: --- Server started and logger is working ---
+2025-07-20T07:52:29.600Z: [Auth] Login attempt for email: lulu@gmail.com
+2025-07-20T07:52:29.734Z: [Auth] Stored hash for lulu@gmail.com: $2b$10$CV8AWRNMFGT438qh53E8BOV4l1YzHOT/PaVdvnLbzRK8x2hpOgcJC
+2025-07-20T07:52:29.735Z: [Auth] Incoming password: 1234abCD#
+2025-07-20T07:52:30.460Z: [Auth] bcrypt.compare result for lulu@gmail.com: true
+2025-07-20T07:52:30.499Z: [Auth] User logged in successfully: lulu@gmail.com, ID: 68776b32be7e3eb279f9b2db
+2025-07-20T07:52:30.499Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmIzMmJlN2UzZWIyNzlmOWIyZGIiLCJlbWFpbCI6Imx1bHVAZ21haWwuY29tIiwibmFtZSI6IlBhbmthaiBTaGFybWEiLCJzdWJzY3JpcHRpb25TdGF0dXMiOiJmcmVlIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NTI5OTc5NTAsImV4cCI6MTc1MzA4NDM1MH0.LzOaVKynfi7SwGRiy_2lXZEr6jJhMfhjMHkgW6gqBpg
+2025-07-20T08:14:01.968Z: --- Server started and logger is working ---
+2025-07-20T08:16:08.914Z: --- Server started and logger is working ---
+2025-07-20T08:19:51.614Z: --- Server started and logger is working ---
+2025-07-20T08:29:10.616Z: --- Server started and logger is working ---
+2025-07-20T08:35:35.114Z: --- Server started and logger is working ---
+2025-07-20T08:49:43.939Z: --- Server started and logger is working ---
+2025-07-20T08:52:43.116Z: --- Server started and logger is working ---
+2025-07-20T08:54:17.675Z: --- Server started and logger is working ---
+2025-07-20T08:57:54.936Z: --- Server started and logger is working ---
+2025-07-20T09:53:20.403Z: --- Server started and logger is working ---
+2025-07-20T10:09:23.917Z: [Auth] Login attempt for email: lulu@gmail.com
+2025-07-20T10:09:23.982Z: [Auth] Incoming password: 1234abCD#
+2025-07-20T10:09:23.982Z: [Auth] Stored hash for lulu@gmail.com: $2b$10$CV8AWRNMFGT438qh53E8BOV4l1YzHOT/PaVdvnLbzRK8x2hpOgcJC
+2025-07-20T10:09:24.117Z: [Auth] bcrypt.compare result for lulu@gmail.com: true
+2025-07-20T10:09:24.121Z: [Auth] User logged in successfully: lulu@gmail.com, ID: 68776b32be7e3eb279f9b2db
+2025-07-20T10:09:24.121Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmIzMmJlN2UzZWIyNzlmOWIyZGIiLCJlbWFpbCI6Imx1bHVAZ21haWwuY29tIiwibmFtZSI6IlBhbmthaiBTaGFybWEiLCJzdWJzY3JpcHRpb25TdGF0dXMiOiJmcmVlIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NTMwMDYxNjQsImV4cCI6MTc1MzA5MjU2NH0.Ij-SYOnxdKiia1y0z7Z_Enc8ksrkwGsH9NRWvSkvFrw
+2025-07-20T10:23:39.301Z: --- Server started and logger is working ---
+2025-07-20T10:29:57.192Z: --- Server started and logger is working ---
+2025-07-20T10:32:56.455Z: --- Server started and logger is working ---
+2025-07-20T10:36:02.214Z: --- Server started and logger is working ---
+2025-07-20T10:40:50.380Z: --- Server started and logger is working ---
+2025-07-20T17:18:48.557Z: --- Server started and logger is working ---
+2025-07-20T17:22:36.198Z: --- Server started and logger is working ---
+2025-07-20T18:11:17.012Z: --- Server started and logger is working ---
+2025-07-20T18:21:05.467Z: --- Server started and logger is working ---
+2025-07-20T18:28:15.961Z: --- Server started and logger is working ---
+2025-07-21T09:00:09.555Z: --- Server started and logger is working ---
+2025-07-21T09:48:20.418Z: --- Server started and logger is working ---
+2025-07-21T10:17:05.649Z: [Auth] Login attempt for email: lulu@gmail.com
+2025-07-21T10:17:05.716Z: [Auth] Stored hash for lulu@gmail.com: $2b$10$CV8AWRNMFGT438qh53E8BOV4l1YzHOT/PaVdvnLbzRK8x2hpOgcJC
+2025-07-21T10:17:05.717Z: [Auth] Incoming password: 1234abCD#
+2025-07-21T10:17:06.086Z: [Auth] bcrypt.compare result for lulu@gmail.com: true
+2025-07-21T10:17:06.097Z: [Auth] User logged in successfully: lulu@gmail.com, ID: 68776b32be7e3eb279f9b2db
+2025-07-21T10:17:06.098Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmIzMmJlN2UzZWIyNzlmOWIyZGIiLCJlbWFpbCI6Imx1bHVAZ21haWwuY29tIiwibmFtZSI6IlBhbmthaiBTaGFybWEiLCJzdWJzY3JpcHRpb25TdGF0dXMiOiJmcmVlIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NTMwOTMwMjYsImV4cCI6MTc1MzE3OTQyNn0.ZYzuWfg0cLV57BvhYvaGkOdaPNEODNGoD2L5bCMlUf4
+2025-07-21T11:11:38.877Z: --- Server started and logger is working ---
+2025-07-21T16:33:11.470Z: --- Server started and logger is working ---
+2025-07-21T16:47:12.856Z: --- Server started and logger is working ---
+2025-07-21T16:52:18.546Z: --- Server started and logger is working ---
+2025-07-21T17:03:15.882Z: --- Server started and logger is working ---
+2025-07-21T17:13:35.098Z: --- Server started and logger is working ---
+2025-07-21T17:41:59.153Z: --- Server started and logger is working ---
+2025-07-21T17:44:48.391Z: --- Server started and logger is working ---
+2025-07-21T17:48:44.314Z: [Auth] Login attempt for email: lulu@gmail.com
+2025-07-21T17:48:44.397Z: [Auth] Stored hash for lulu@gmail.com: $2b$10$CV8AWRNMFGT438qh53E8BOV4l1YzHOT/PaVdvnLbzRK8x2hpOgcJC
+2025-07-21T17:48:44.397Z: [Auth] Incoming password: 1234abCD#
+2025-07-21T17:48:44.539Z: [Auth] bcrypt.compare result for lulu@gmail.com: true
+2025-07-21T17:48:44.544Z: [Auth] User logged in successfully: lulu@gmail.com, ID: 68776b32be7e3eb279f9b2db
+2025-07-21T17:48:44.544Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmIzMmJlN2UzZWIyNzlmOWIyZGIiLCJlbWFpbCI6Imx1bHVAZ21haWwuY29tIiwibmFtZSI6IlBhbmthaiBTaGFybWEiLCJzdWJzY3JpcHRpb25TdGF0dXMiOiJmcmVlIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NTMxMjAxMjQsImV4cCI6MTc1MzIwNjUyNH0.q6Ag83mb-Tdry0Q-9uvlYglLzbxeC3cTp2wU1bs1Ae8
+2025-07-21T19:02:49.210Z: [Auth] Login attempt for email: shashanksingh8707@gmail.com
+2025-07-21T19:02:49.249Z: [Auth] Stored hash for shashanksingh8707@gmail.com: $2b$10$OsYz.CCfRtyvjBz2FOPsm.10.uep8JqPz9lXbq6zSRJrEkCPxaGq.
+2025-07-21T19:02:49.249Z: [Auth] Incoming password: 8707abCD#
+2025-07-21T19:02:49.448Z: [Auth] bcrypt.compare result for shashanksingh8707@gmail.com: true
+2025-07-21T19:02:49.457Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmI5YmJlN2UzZWIyNzlmOWIyZTAiLCJlbWFpbCI6InNoYXNoYW5rc2luZ2g4NzA3QGdtYWlsLmNvbSIsIm5hbWUiOiJTaGFzaGFuayBTaW5naCIsInN1YnNjcmlwdGlvblN0YXR1cyI6ImZyZWUiLCJyb2xlIjoidXNlciIsImlhdCI6MTc1MzEyNDU2OSwiZXhwIjoxNzUzMjEwOTY5fQ.GowNaWZoxayAnZwOq1pODA9ePOHzY1YQ98gRiI3Wi3Q
+2025-07-21T19:02:49.457Z: [Auth] User logged in successfully: shashanksingh8707@gmail.com, ID: 68776b9bbe7e3eb279f9b2e0
+2025-07-22T07:53:18.424Z: --- Server started and logger is working ---
+2025-07-22T09:01:36.128Z: [Auth] Login attempt for email: lulu@gmail.com
+2025-07-22T09:01:36.175Z: [Auth] Stored hash for lulu@gmail.com: $2b$10$CV8AWRNMFGT438qh53E8BOV4l1YzHOT/PaVdvnLbzRK8x2hpOgcJC
+2025-07-22T09:01:36.176Z: [Auth] Incoming password: 1234abCD#
+2025-07-22T09:01:36.371Z: [Auth] bcrypt.compare result for lulu@gmail.com: true
+2025-07-22T09:01:36.377Z: [Auth] User logged in successfully: lulu@gmail.com, ID: 68776b32be7e3eb279f9b2db
+2025-07-22T09:01:36.377Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmIzMmJlN2UzZWIyNzlmOWIyZGIiLCJlbWFpbCI6Imx1bHVAZ21haWwuY29tIiwibmFtZSI6IlBhbmthaiBTaGFybWEiLCJzdWJzY3JpcHRpb25TdGF0dXMiOiJmcmVlIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NTMxNzQ4OTYsImV4cCI6MTc1MzI2MTI5Nn0.aunZfkkh8ixlFkrIWYE4umffJiq8gGvee924aeZoLW8
+2025-07-22T09:22:16.641Z: --- Server started and logger is working ---
+2025-07-22T09:30:49.782Z: --- Server started and logger is working ---
+2025-07-22T09:38:33.967Z: --- Server started and logger is working ---
+2025-07-22T09:39:24.690Z: --- Server started and logger is working ---
+2025-07-22T09:51:56.803Z: --- Server started and logger is working ---
+2025-07-22T09:56:29.148Z: --- Server started and logger is working ---
+2025-07-22T10:25:25.636Z: --- Server started and logger is working ---
+2025-07-22T10:38:52.090Z: --- Server started and logger is working ---
+2025-07-22T10:41:23.118Z: --- Server started and logger is working ---
+2025-07-22T10:45:27.874Z: --- Server started and logger is working ---
+2025-07-22T10:50:24.646Z: --- Server started and logger is working ---
+2025-07-22T11:02:09.855Z: --- Server started and logger is working ---
+2025-07-22T11:10:14.485Z: --- Server started and logger is working ---
+2025-07-22T11:18:26.347Z: --- Server started and logger is working ---
+2025-07-22T11:18:48.053Z: [Auth] Login attempt for email: lulu@gmail.com
+2025-07-22T11:18:48.205Z: [Auth] Stored hash for lulu@gmail.com: $2b$10$CV8AWRNMFGT438qh53E8BOV4l1YzHOT/PaVdvnLbzRK8x2hpOgcJC
+2025-07-22T11:18:48.206Z: [Auth] Incoming password: 1234abCD#
+2025-07-22T11:18:48.475Z: [Auth] bcrypt.compare result for lulu@gmail.com: true
+2025-07-22T11:18:48.483Z: [Auth] User logged in successfully: lulu@gmail.com, ID: 68776b32be7e3eb279f9b2db
+2025-07-22T11:18:48.483Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmIzMmJlN2UzZWIyNzlmOWIyZGIiLCJlbWFpbCI6Imx1bHVAZ21haWwuY29tIiwibmFtZSI6IlBhbmthaiBTaGFybWEiLCJzdWJzY3JpcHRpb25TdGF0dXMiOiJmcmVlIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NTMxODMxMjgsImV4cCI6MTc1MzI2OTUyOH0.pX6z9GfRybcwMSYugKLo_92OgZtzs7mN5La-1j4bnd8
+2025-07-22T17:16:51.111Z: --- Server started and logger is working ---
+2025-07-22T17:28:28.618Z: --- Server started and logger is working ---
+2025-07-22T17:52:05.833Z: --- Server started and logger is working ---
+2025-07-22T17:58:08.127Z: --- Server started and logger is working ---
+2025-07-22T18:16:30.473Z: --- Server started and logger is working ---
+2025-07-22T18:33:17.766Z: --- Server started and logger is working ---
+2025-07-22T18:36:17.138Z: --- Server started and logger is working ---
+2025-07-22T18:40:07.454Z: --- Server started and logger is working ---
+2025-07-22T18:47:13.351Z: --- Server started and logger is working ---
+2025-07-22T18:57:25.943Z: --- Server started and logger is working ---
+2025-07-22T19:08:58.839Z: --- Server started and logger is working ---
+2025-07-22T20:19:57.966Z: --- Server started and logger is working ---
+2025-07-23T06:56:19.974Z: --- Server started and logger is working ---
+2025-07-23T07:15:26.072Z: --- Server started and logger is working ---
+2025-07-23T08:14:34.013Z: --- Server started and logger is working ---
+2025-07-23T08:15:59.489Z: [Auth] Login attempt for email: lulu@gmail.com
+2025-07-23T08:16:00.089Z: [Auth] Stored hash for lulu@gmail.com: $2b$10$CV8AWRNMFGT438qh53E8BOV4l1YzHOT/PaVdvnLbzRK8x2hpOgcJC
+2025-07-23T08:16:00.090Z: [Auth] Incoming password: 1234abCD#
+2025-07-23T08:16:00.481Z: [Auth] bcrypt.compare result for lulu@gmail.com: true
+2025-07-23T08:16:00.493Z: [Auth] User logged in successfully: lulu@gmail.com, ID: 68776b32be7e3eb279f9b2db
+2025-07-23T08:16:00.494Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmIzMmJlN2UzZWIyNzlmOWIyZGIiLCJlbWFpbCI6Imx1bHVAZ21haWwuY29tIiwibmFtZSI6IlBhbmthaiBTaGFybWEiLCJzdWJzY3JpcHRpb25TdGF0dXMiOiJmcmVlIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NTMyNTg1NjAsImV4cCI6MTc1MzM0NDk2MH0.mWJzVm0wp5rx8FdVHYQl_ytxQ9UqcA4fvLu1XHMre9s
+2025-07-23T08:20:04.595Z: --- Server started and logger is working ---
+2025-07-23T08:28:14.716Z: --- Server started and logger is working ---
+2025-07-23T08:28:59.059Z: [Auth] Login attempt for email: shashanksingh8707@gmail.com
+2025-07-23T08:28:59.164Z: [Auth] Stored hash for shashanksingh8707@gmail.com: $2b$10$OsYz.CCfRtyvjBz2FOPsm.10.uep8JqPz9lXbq6zSRJrEkCPxaGq.
+2025-07-23T08:28:59.164Z: [Auth] Incoming password: 8707abCD#
+2025-07-23T08:28:59.576Z: [Auth] bcrypt.compare result for shashanksingh8707@gmail.com: true
+2025-07-23T08:28:59.589Z: [Auth] User logged in successfully: shashanksingh8707@gmail.com, ID: 68776b9bbe7e3eb279f9b2e0
+2025-07-23T08:28:59.589Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmI5YmJlN2UzZWIyNzlmOWIyZTAiLCJlbWFpbCI6InNoYXNoYW5rc2luZ2g4NzA3QGdtYWlsLmNvbSIsIm5hbWUiOiJTaGFzaGFuayBTaW5naCIsInN1YnNjcmlwdGlvblN0YXR1cyI6ImZyZWUiLCJyb2xlIjoidXNlciIsImlhdCI6MTc1MzI1OTMzOSwiZXhwIjoxNzUzMzQ1NzM5fQ.tm3HpO_jo7h6wl_CC2MmiD42iP4DFeuq8L0fMtNr1K4
+2025-07-23T08:32:52.548Z: --- Server started and logger is working ---
+2025-07-23T08:48:37.123Z: [Auth] Login attempt for email: shashanksingh8707@gmail.com
+2025-07-23T08:48:37.190Z: [Auth] Incoming password: 8707abCD#
+2025-07-23T08:48:37.190Z: [Auth] Stored hash for shashanksingh8707@gmail.com: $2b$10$OsYz.CCfRtyvjBz2FOPsm.10.uep8JqPz9lXbq6zSRJrEkCPxaGq.
+2025-07-23T08:48:37.314Z: [Auth] bcrypt.compare result for shashanksingh8707@gmail.com: true
+2025-07-23T08:48:37.317Z: [Auth] User logged in successfully: shashanksingh8707@gmail.com, ID: 68776b9bbe7e3eb279f9b2e0
+2025-07-23T08:48:37.317Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmI5YmJlN2UzZWIyNzlmOWIyZTAiLCJlbWFpbCI6InNoYXNoYW5rc2luZ2g4NzA3QGdtYWlsLmNvbSIsIm5hbWUiOiJTaGFzaGFuayBTaW5naCIsInN1YnNjcmlwdGlvblN0YXR1cyI6ImZyZWUiLCJyb2xlIjoidXNlciIsImlhdCI6MTc1MzI2MDUxNywiZXhwIjoxNzUzMzQ2OTE3fQ.UvmCq62q2oisvsCjHjQQmmeK5H10JKtIXkVEU9ulg7A
+2025-07-23T08:49:03.201Z: --- Register route hit ---
+2025-07-23T08:49:03.202Z: [Auth] Register attempt for email: mytrust@gmail.com
+2025-07-23T08:49:03.459Z: [Auth] User registered successfully: mytrust@gmail.com, ID: 6880a1ff1763df2fd8247c30
+2025-07-23T08:49:03.470Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODgwYTFmZjE3NjNkZjJmZDgyNDdjMzAiLCJlbWFpbCI6Im15dHJ1c3RAZ21haWwuY29tIiwibmFtZSI6Ik15IFRydXN0Iiwic3Vic2NyaXB0aW9uU3RhdHVzIjoiZnJlZSIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzUzMjYwNTQzLCJleHAiOjE3NTMzNDY5NDN9.afxYyjAMy-Q1s7cSIiuZVYD5W9QOABqkdfs08nbo_V8
+2025-07-23T08:49:03.461Z: [Auth] New user object: {"name":"My Trust","email":"mytrust@gmail.com","password":"$2b$10$aqVVRsscZ/Ynb5n7MLja3ev2A4.zhf06qg9OLVMk.tLByWsOMILJG","phoneNumber":"9219331120","subscriptionStatus":"free","quizResultSummary":"No quiz results yet.","psychometricReport":null,"totalSkills":0,"completedSkills":0,"timelineEvents":0,"referralBalance":0,"unreadAlerts":0,"resumes":[],"role":"user","skillPoints":0,"badges":[],"_id":"6880a1ff1763df2fd8247c30","quizHistory":[],"counsellorHistory":[],"trackedSkills":[],"createdAt":"2025-07-23T08:49:03.267Z","updatedAt":"2025-07-23T08:49:03.267Z","__v":0}
+2025-07-23T08:53:09.873Z: --- Server started and logger is working ---
+2025-07-23T09:16:23.592Z: [Auth] Login attempt for email: lulu@gmail.com
+2025-07-23T09:16:23.916Z: [Auth] Stored hash for lulu@gmail.com: $2b$10$CV8AWRNMFGT438qh53E8BOV4l1YzHOT/PaVdvnLbzRK8x2hpOgcJC
+2025-07-23T09:16:23.922Z: [Auth] Incoming password: 1234abCD#
+2025-07-23T09:16:25.522Z: [Auth] bcrypt.compare result for lulu@gmail.com: true
+2025-07-23T09:16:25.571Z: [Auth] User logged in successfully: lulu@gmail.com, ID: 68776b32be7e3eb279f9b2db
+2025-07-23T09:16:25.573Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmIzMmJlN2UzZWIyNzlmOWIyZGIiLCJlbWFpbCI6Imx1bHVAZ21haWwuY29tIiwibmFtZSI6IlBhbmthaiBTaGFybWEiLCJzdWJzY3JpcHRpb25TdGF0dXMiOiJmcmVlIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NTMyNjIxODUsImV4cCI6MTc1MzM0ODU4NX0.nmWyX_Pmula49tSX-tIsdd5kP_nFJgI_LqqW9Bm9poI
+2025-07-23T09:17:42.505Z: --- Server started and logger is working ---
+2025-07-23T09:20:10.543Z: [Auth] Login attempt for email: shashanksingh8707@gmail.com
+2025-07-23T09:20:10.603Z: [Auth] Incoming password: 8707abCD#
+2025-07-23T09:20:10.603Z: [Auth] Stored hash for shashanksingh8707@gmail.com: $2b$10$OsYz.CCfRtyvjBz2FOPsm.10.uep8JqPz9lXbq6zSRJrEkCPxaGq.
+2025-07-23T09:20:10.738Z: [Auth] bcrypt.compare result for shashanksingh8707@gmail.com: true
+2025-07-23T09:20:10.741Z: [Auth] User logged in successfully: shashanksingh8707@gmail.com, ID: 68776b9bbe7e3eb279f9b2e0
+2025-07-23T09:20:10.741Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmI5YmJlN2UzZWIyNzlmOWIyZTAiLCJlbWFpbCI6InNoYXNoYW5rc2luZ2g4NzA3QGdtYWlsLmNvbSIsIm5hbWUiOiJTaGFzaGFuayBTaW5naCIsInN1YnNjcmlwdGlvblN0YXR1cyI6ImZyZWUiLCJyb2xlIjoidXNlciIsImlhdCI6MTc1MzI2MjQxMCwiZXhwIjoxNzUzMzQ4ODEwfQ.-IkaJc_JgJ28KxS8LTrJnyUa0_SHTDefMjlAi49EtFA
+2025-07-23T09:24:34.968Z: --- Server started and logger is working ---
+2025-07-23T09:26:36.081Z: [Auth] Login attempt for email: lulu@gmail.com
+2025-07-23T09:26:36.130Z: [Auth] Stored hash for lulu@gmail.com: $2b$10$CV8AWRNMFGT438qh53E8BOV4l1YzHOT/PaVdvnLbzRK8x2hpOgcJC
+2025-07-23T09:26:36.130Z: [Auth] Incoming password: 1234abCD#
+2025-07-23T09:26:36.256Z: [Auth] bcrypt.compare result for lulu@gmail.com: true
+2025-07-23T09:26:36.260Z: [Auth] User logged in successfully: lulu@gmail.com, ID: 68776b32be7e3eb279f9b2db
+2025-07-23T09:26:36.260Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmIzMmJlN2UzZWIyNzlmOWIyZGIiLCJlbWFpbCI6Imx1bHVAZ21haWwuY29tIiwibmFtZSI6IlBhbmthaiBTaGFybWEiLCJzdWJzY3JpcHRpb25TdGF0dXMiOiJmcmVlIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NTMyNjI3OTYsImV4cCI6MTc1MzM0OTE5Nn0.o2ag72c-nBjfq1g90odYPmI5P_M-ywENfi6_AcwMy8o
+2025-07-23T12:48:56.353Z: --- Server started and logger is working ---
+2025-07-23T13:18:49.892Z: --- Server started and logger is working ---
+2025-07-23T13:20:49.195Z: --- Server started and logger is working ---
+2025-07-23T15:53:47.516Z: --- Server started and logger is working ---
+2025-07-23T15:55:36.075Z: --- Server started and logger is working ---
+2025-07-23T15:57:01.799Z: --- Server started and logger is working ---
+2025-07-23T16:01:02.248Z: --- Server started and logger is working ---
+2025-07-23T16:06:49.482Z: --- Server started and logger is working ---
+2025-07-24T09:54:56.714Z: [Auth] Login attempt for email: lulu@gmail.com
+2025-07-24T09:54:57.087Z: [Auth] Stored hash for lulu@gmail.com: $2b$10$CV8AWRNMFGT438qh53E8BOV4l1YzHOT/PaVdvnLbzRK8x2hpOgcJC
+2025-07-24T09:54:57.088Z: [Auth] Incoming password: 1234abCD#
+2025-07-24T09:54:57.350Z: [Auth] bcrypt.compare result for lulu@gmail.com: true
+2025-07-24T09:54:57.355Z: [Auth] User logged in successfully: lulu@gmail.com, ID: 68776b32be7e3eb279f9b2db
+2025-07-24T09:54:57.355Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmIzMmJlN2UzZWIyNzlmOWIyZGIiLCJlbWFpbCI6Imx1bHVAZ21haWwuY29tIiwibmFtZSI6IlBhbmthaiBTaGFybWEiLCJzdWJzY3JpcHRpb25TdGF0dXMiOiJmcmVlIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NTMzNTA4OTcsImV4cCI6MTc1MzQzNzI5N30.AuNhacmVMVCfDE50REpVWT4ghB_gxdm02mZJ83Huc7s
+2025-07-24T12:13:55.687Z: --- Server started and logger is working ---
+2025-07-25T16:12:15.257Z: --- Server started and logger is working ---
+2025-07-25T16:14:38.557Z: [Auth] Login attempt for email: mytrust@gmail.com
+2025-07-25T16:14:38.653Z: [Auth] Stored hash for mytrust@gmail.com: $2b$10$aqVVRsscZ/Ynb5n7MLja3ev2A4.zhf06qg9OLVMk.tLByWsOMILJG
+2025-07-25T16:14:38.656Z: [Auth] Incoming password: 1234abCD#
+2025-07-25T16:14:38.960Z: [Auth] bcrypt.compare result for mytrust@gmail.com: true
+2025-07-25T16:14:38.979Z: [Auth] User logged in successfully: mytrust@gmail.com, ID: 6880a1ff1763df2fd8247c30
+2025-07-25T16:14:38.979Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODgwYTFmZjE3NjNkZjJmZDgyNDdjMzAiLCJlbWFpbCI6Im15dHJ1c3RAZ21haWwuY29tIiwibmFtZSI6Ik15IFRydXN0Iiwic3Vic2NyaXB0aW9uU3RhdHVzIjoiZnJlZSIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzUzNDYwMDc4LCJleHAiOjE3NTM1NDY0Nzh9.yu8fD6_5-RIaUxUTn9Ohts3oyrOfy0f0n1vCMj94QUs
+2025-07-25T18:11:45.299Z: --- Server started and logger is working ---
+2025-07-26T10:52:34.368Z: --- Server started and logger is working ---
+2025-07-26T12:55:51.818Z: [Auth] Login attempt for email: lulumall@gmail.com
+2025-07-26T12:55:51.862Z: [Auth] Login failed: User not found for email lulumall@gmail.com.
+2025-07-26T12:55:52.943Z: [Auth] Login attempt for email: lulumall@gmail.com
+2025-07-26T12:55:52.983Z: [Auth] Login failed: User not found for email lulumall@gmail.com.
+2025-07-26T12:55:53.615Z: [Auth] Login attempt for email: lulumall@gmail.com
+2025-07-26T12:55:53.654Z: [Auth] Login failed: User not found for email lulumall@gmail.com.
+2025-07-26T12:55:53.823Z: [Auth] Login attempt for email: lulumall@gmail.com
+2025-07-26T12:55:53.863Z: [Auth] Login failed: User not found for email lulumall@gmail.com.
+2025-07-26T12:55:54.008Z: [Auth] Login attempt for email: lulumall@gmail.com
+2025-07-26T12:55:54.048Z: [Auth] Login failed: User not found for email lulumall@gmail.com.
+2025-07-26T12:55:55.271Z: [Auth] Login attempt for email: lulumall@gmail.com
+2025-07-26T12:55:55.311Z: [Auth] Login failed: User not found for email lulumall@gmail.com.
+2025-07-26T12:55:55.711Z: [Auth] Login attempt for email: lulumall@gmail.com
+2025-07-26T12:55:55.756Z: [Auth] Login failed: User not found for email lulumall@gmail.com.
+2025-07-26T12:56:04.366Z: [Auth] Login attempt for email: lulumall@gmail.com
+2025-07-26T12:56:04.407Z: [Auth] Login failed: User not found for email lulumall@gmail.com.
+2025-07-26T12:56:16.399Z: [Auth] Login attempt for email: garjutechnologies@gmail.com
+2025-07-26T12:56:16.439Z: [Auth] Login failed: User not found for email garjutechnologies@gmail.com.
+2025-07-26T12:56:18.023Z: [Auth] Login attempt for email: garjutechnologies@gmail.com
+2025-07-26T12:56:18.071Z: [Auth] Login failed: User not found for email garjutechnologies@gmail.com.
+2025-07-26T12:57:17.549Z: [Auth] Login attempt for email: garjutechnologies@gmail.com
+2025-07-26T12:57:17.593Z: [Auth] Login failed: User not found for email garjutechnologies@gmail.com.
+2025-07-26T13:01:08.404Z: [Auth] Login attempt for email: lulumall@gmail.com
+2025-07-26T13:01:08.447Z: [Auth] Login failed: User not found for email lulumall@gmail.com.
+2025-07-26T13:01:28.171Z: [Auth] Login attempt for email: lulu@gmail.com
+2025-07-26T13:01:28.233Z: [Auth] Stored hash for lulu@gmail.com: $2b$10$CV8AWRNMFGT438qh53E8BOV4l1YzHOT/PaVdvnLbzRK8x2hpOgcJC
+2025-07-26T13:01:28.234Z: [Auth] Incoming password: 1234abCD#
+2025-07-26T13:01:28.430Z: [Auth] bcrypt.compare result for lulu@gmail.com: true
+2025-07-26T13:01:28.437Z: [Auth] User logged in successfully: lulu@gmail.com, ID: 68776b32be7e3eb279f9b2db
+2025-07-26T13:01:28.437Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmIzMmJlN2UzZWIyNzlmOWIyZGIiLCJlbWFpbCI6Imx1bHVAZ21haWwuY29tIiwibmFtZSI6IlBhbmthaiBTaGFybWEiLCJzdWJzY3JpcHRpb25TdGF0dXMiOiJmcmVlIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NTM1MzQ4ODgsImV4cCI6MTc1MzYyMTI4OH0.IdVBaL-Be34fvRgWRca1RuPLPtKgQyZVzMmqU_sI9Rk
+2025-07-26T18:17:19.085Z: [Auth] Login attempt for email: garjutechnologies@gmail.com
+2025-07-26T18:17:19.132Z: [Auth] Login failed: User not found for email garjutechnologies@gmail.com.
+2025-07-26T18:17:32.315Z: [Auth] Login attempt for email: lulu@gmail.com
+2025-07-26T18:17:32.373Z: [Auth] Stored hash for lulu@gmail.com: $2b$10$CV8AWRNMFGT438qh53E8BOV4l1YzHOT/PaVdvnLbzRK8x2hpOgcJC
+2025-07-26T18:17:32.374Z: [Auth] Incoming password: 1234abCD#
+2025-07-26T18:17:32.623Z: [Auth] bcrypt.compare result for lulu@gmail.com: true
+2025-07-26T18:17:32.627Z: [Auth] User logged in successfully: lulu@gmail.com, ID: 68776b32be7e3eb279f9b2db
+2025-07-26T18:17:32.627Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmIzMmJlN2UzZWIyNzlmOWIyZGIiLCJlbWFpbCI6Imx1bHVAZ21haWwuY29tIiwibmFtZSI6IlBhbmthaiBTaGFybWEiLCJzdWJzY3JpcHRpb25TdGF0dXMiOiJmcmVlIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NTM1NTM4NTIsImV4cCI6MTc1MzY0MDI1Mn0.XLG63nSmJ8mgpORB6Kelu3uq5SRvrXaySdlf8M5Ec5k
+2025-07-28T06:36:54.619Z: [Auth] Login attempt for email: lulu@gmail.com
+2025-07-28T06:36:55.025Z: [Auth] Stored hash for lulu@gmail.com: $2b$10$CV8AWRNMFGT438qh53E8BOV4l1YzHOT/PaVdvnLbzRK8x2hpOgcJC
+2025-07-28T06:36:55.030Z: [Auth] Incoming password: 1234abCD#
+2025-07-28T06:36:56.160Z: [Auth] bcrypt.compare result for lulu@gmail.com: true
+2025-07-28T06:36:56.187Z: [Auth] User logged in successfully: lulu@gmail.com, ID: 68776b32be7e3eb279f9b2db
+2025-07-28T06:36:56.188Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmIzMmJlN2UzZWIyNzlmOWIyZGIiLCJlbWFpbCI6Imx1bHVAZ21haWwuY29tIiwibmFtZSI6IlBhbmthaiBTaGFybWEiLCJzdWJzY3JpcHRpb25TdGF0dXMiOiJmcmVlIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NTM2ODQ2MTYsImV4cCI6MTc1Mzc3MTAxNn0.jEkZEaZoGZeQt9PDToLjtTH3HsAZ_rYs2h0Lo9r7Rnk
+2025-07-28T07:14:58.317Z: --- Server started and logger is working ---
+2025-07-28T07:28:53.372Z: --- Server started and logger is working ---
+2025-07-28T07:51:16.314Z: --- Server started and logger is working ---
+2025-07-28T07:53:58.371Z: --- Server started and logger is working ---
+2025-07-28T07:55:33.754Z: --- Server started and logger is working ---
+2025-07-28T08:12:24.711Z: --- Server started and logger is working ---
+2025-07-28T08:16:45.435Z: --- Server started and logger is working ---
+2025-07-28T08:20:45.333Z: --- Server started and logger is working ---
+2025-07-28T08:23:20.812Z: --- Server started and logger is working ---
+2025-07-28T08:33:08.030Z: --- Server started and logger is working ---
+2025-07-28T08:36:10.133Z: --- Server started and logger is working ---
+2025-07-28T08:39:25.183Z: --- Server started and logger is working ---
+2025-07-28T08:42:56.853Z: --- Server started and logger is working ---
+2025-07-28T08:57:55.870Z: --- Server started and logger is working ---
+2025-07-28T08:59:09.365Z: [Auth] Login attempt for email: shashanksingh8707@gmail.com
+2025-07-28T08:59:09.411Z: [Auth] Stored hash for shashanksingh8707@gmail.com: $2b$10$OsYz.CCfRtyvjBz2FOPsm.10.uep8JqPz9lXbq6zSRJrEkCPxaGq.
+2025-07-28T08:59:09.412Z: [Auth] Incoming password: 8707abCD#
+2025-07-28T08:59:09.575Z: [Auth] bcrypt.compare result for shashanksingh8707@gmail.com: true
+2025-07-28T08:59:09.578Z: [Auth] User logged in successfully: shashanksingh8707@gmail.com, ID: 68776b9bbe7e3eb279f9b2e0
+2025-07-28T08:59:09.578Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmI5YmJlN2UzZWIyNzlmOWIyZTAiLCJlbWFpbCI6InNoYXNoYW5rc2luZ2g4NzA3QGdtYWlsLmNvbSIsIm5hbWUiOiJTaGFzaGFuayBTaW5naCIsInN1YnNjcmlwdGlvblN0YXR1cyI6ImZyZWUiLCJyb2xlIjoidXNlciIsImlhdCI6MTc1MzY5MzE0OSwiZXhwIjoxNzUzNzc5NTQ5fQ.ecR8GShN1IpMK4YFQIBrYNSrAGZ1ICP4OBIfMYe9EUg
+2025-07-28T09:03:06.001Z: --- Server started and logger is working ---
+2025-07-28T09:19:46.342Z: [Auth] Login attempt for email: shashanksingh8707@gmail.com
+2025-07-28T09:19:46.384Z: [Auth] Stored hash for shashanksingh8707@gmail.com: $2b$10$OsYz.CCfRtyvjBz2FOPsm.10.uep8JqPz9lXbq6zSRJrEkCPxaGq.
+2025-07-28T09:19:46.385Z: [Auth] Incoming password: 8707abCD#
+2025-07-28T09:19:46.513Z: [Auth] bcrypt.compare result for shashanksingh8707@gmail.com: true
+2025-07-28T09:19:46.517Z: [Auth] User logged in successfully: shashanksingh8707@gmail.com, ID: 68776b9bbe7e3eb279f9b2e0
+2025-07-28T09:19:46.517Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmI5YmJlN2UzZWIyNzlmOWIyZTAiLCJlbWFpbCI6InNoYXNoYW5rc2luZ2g4NzA3QGdtYWlsLmNvbSIsIm5hbWUiOiJTaGFzaGFuayBTaW5naCIsInN1YnNjcmlwdGlvblN0YXR1cyI6ImZyZWUiLCJyb2xlIjoidXNlciIsImlhdCI6MTc1MzY5NDM4NiwiZXhwIjoxNzUzNzgwNzg2fQ.zVI4sEf-NKgoOcjxkxWAaOOjXftOlgLtFpAh5UIJnH4
+2025-07-28T09:21:42.381Z: [Auth] Login attempt for email: lulu@gmail.com
+2025-07-28T09:21:42.422Z: [Auth] Stored hash for lulu@gmail.com: $2b$10$CV8AWRNMFGT438qh53E8BOV4l1YzHOT/PaVdvnLbzRK8x2hpOgcJC
+2025-07-28T09:21:42.423Z: [Auth] Incoming password: 1234abCD#
+2025-07-28T09:21:42.540Z: [Auth] bcrypt.compare result for lulu@gmail.com: true
+2025-07-28T09:21:42.542Z: [Auth] User logged in successfully: lulu@gmail.com, ID: 68776b32be7e3eb279f9b2db
+2025-07-28T09:21:42.542Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmIzMmJlN2UzZWIyNzlmOWIyZGIiLCJlbWFpbCI6Imx1bHVAZ21haWwuY29tIiwibmFtZSI6IlBhbmthaiBTaGFybWEiLCJzdWJzY3JpcHRpb25TdGF0dXMiOiJmcmVlIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NTM2OTQ1MDIsImV4cCI6MTc1Mzc4MDkwMn0.3OMv-Lc2mg6vM1RNRtuPzwXfZKPLCBSND2wnCI5gVQY
+2025-07-28T09:43:29.242Z: [Auth] Login attempt for email: shashanksingh8707@gmail.com
+2025-07-28T09:43:29.422Z: [Auth] Stored hash for shashanksingh8707@gmail.com: $2b$10$OsYz.CCfRtyvjBz2FOPsm.10.uep8JqPz9lXbq6zSRJrEkCPxaGq.
+2025-07-28T09:43:29.424Z: [Auth] Incoming password: 8707abCD#
+2025-07-28T09:43:30.123Z: [Auth] bcrypt.compare result for shashanksingh8707@gmail.com: true
+2025-07-28T09:43:30.138Z: [Auth] User logged in successfully: shashanksingh8707@gmail.com, ID: 68776b9bbe7e3eb279f9b2e0
+2025-07-28T09:43:30.138Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmI5YmJlN2UzZWIyNzlmOWIyZTAiLCJlbWFpbCI6InNoYXNoYW5rc2luZ2g4NzA3QGdtYWlsLmNvbSIsIm5hbWUiOiJTaGFzaGFuayBTaW5naCIsInN1YnNjcmlwdGlvblN0YXR1cyI6ImZyZWUiLCJyb2xlIjoidXNlciIsImlhdCI6MTc1MzY5NTgxMCwiZXhwIjoxNzUzNzgyMjEwfQ.NbHi2qMfcRAT-rjiBQvROoMLJ--X2grwoOC9-xGXf_o
+2025-07-28T13:40:33.601Z: --- Server started and logger is working ---
+2025-07-28T13:44:04.340Z: --- Server started and logger is working ---
+2025-07-28T13:47:19.523Z: --- Server started and logger is working ---
+2025-07-28T13:51:20.014Z: --- Server started and logger is working ---
+2025-07-28T14:12:33.107Z: --- Server started and logger is working ---
+2025-07-28T14:14:03.548Z: --- Server started and logger is working ---
+2025-07-28T17:45:01.627Z: --- Server started and logger is working ---
+2025-07-28T17:49:12.088Z: [Auth] Login attempt for email: shashanksingh8707@gmail.com
+2025-07-28T17:49:12.154Z: [Auth] Stored hash for shashanksingh8707@gmail.com: $2b$10$OsYz.CCfRtyvjBz2FOPsm.10.uep8JqPz9lXbq6zSRJrEkCPxaGq.
+2025-07-28T17:49:12.155Z: [Auth] Incoming password: 8707abCD#
+2025-07-28T17:49:12.389Z: [Auth] bcrypt.compare result for shashanksingh8707@gmail.com: true
+2025-07-28T17:49:12.395Z: [Auth] User logged in successfully: shashanksingh8707@gmail.com, ID: 68776b9bbe7e3eb279f9b2e0
+2025-07-28T17:49:12.395Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmI5YmJlN2UzZWIyNzlmOWIyZTAiLCJlbWFpbCI6InNoYXNoYW5rc2luZ2g4NzA3QGdtYWlsLmNvbSIsIm5hbWUiOiJTaGFzaGFuayBTaW5naCIsInN1YnNjcmlwdGlvblN0YXR1cyI6ImZyZWUiLCJyb2xlIjoidXNlciIsImlhdCI6MTc1MzcyNDk1MiwiZXhwIjoxNzUzODExMzUyfQ.n33yCuX23GCeFQVfhRNuOSj8wRA_zVgg21wGy_sfceM
+2025-07-28T17:54:23.007Z: --- Server started and logger is working ---
+2025-07-28T17:58:20.173Z: --- Server started and logger is working ---
+2025-07-28T18:02:50.207Z: --- Server started and logger is working ---
+2025-07-28T18:09:06.926Z: --- Server started and logger is working ---
+2025-07-28T18:26:31.737Z: --- Server started and logger is working ---
+2025-07-28T18:26:34.479Z: [Auth] Login attempt for email: shashanksingh8707@gmail.com
+2025-07-28T18:26:34.543Z: [Auth] Stored hash for shashanksingh8707@gmail.com: $2b$10$OsYz.CCfRtyvjBz2FOPsm.10.uep8JqPz9lXbq6zSRJrEkCPxaGq.
+2025-07-28T18:26:34.544Z: [Auth] Incoming password: 8707abCD#
+2025-07-28T18:26:34.683Z: [Auth] bcrypt.compare result for shashanksingh8707@gmail.com: true
+2025-07-28T18:26:34.688Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmI5YmJlN2UzZWIyNzlmOWIyZTAiLCJlbWFpbCI6InNoYXNoYW5rc2luZ2g4NzA3QGdtYWlsLmNvbSIsIm5hbWUiOiJTaGFzaGFuayBTaW5naCIsInN1YnNjcmlwdGlvblN0YXR1cyI6ImZyZWUiLCJyb2xlIjoidXNlciIsImlhdCI6MTc1MzcyNzE5NCwiZXhwIjoxNzUzODEzNTk0fQ.k-sn59EVyQNvQ0e29grzn97NIuPBY75kQtqlvohi57w
+2025-07-28T18:26:34.688Z: [Auth] User logged in successfully: shashanksingh8707@gmail.com, ID: 68776b9bbe7e3eb279f9b2e0
+2025-07-28T18:49:39.198Z: --- Server started and logger is working ---
+2025-07-28T18:49:44.366Z: [Auth] Login attempt for email: shashanksingh8707@gmail.com
+2025-07-28T18:49:44.436Z: [Auth] Stored hash for shashanksingh8707@gmail.com: $2b$10$OsYz.CCfRtyvjBz2FOPsm.10.uep8JqPz9lXbq6zSRJrEkCPxaGq.
+2025-07-28T18:49:44.436Z: [Auth] Incoming password: 8707abCD#
+2025-07-28T18:49:44.579Z: [Auth] bcrypt.compare result for shashanksingh8707@gmail.com: true
+2025-07-28T18:49:44.584Z: [Auth] User logged in successfully: shashanksingh8707@gmail.com, ID: 68776b9bbe7e3eb279f9b2e0
+2025-07-28T18:49:44.584Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmI5YmJlN2UzZWIyNzlmOWIyZTAiLCJlbWFpbCI6InNoYXNoYW5rc2luZ2g4NzA3QGdtYWlsLmNvbSIsIm5hbWUiOiJTaGFzaGFuayBTaW5naCIsInN1YnNjcmlwdGlvblN0YXR1cyI6ImZyZWUiLCJyb2xlIjoidXNlciIsImlhdCI6MTc1MzcyODU4NCwiZXhwIjoxNzUzODE0OTg0fQ.NyfqyVVLjoOpmZ8TY5ex8qGQ5mI-EWaBHRJPezpNVa8
+2025-07-30T11:09:48.789Z: [Auth] Login attempt for email: shashanksingh8707@gmail.com
+2025-07-30T11:09:49.132Z: [Auth] Stored hash for shashanksingh8707@gmail.com: $2b$10$OsYz.CCfRtyvjBz2FOPsm.10.uep8JqPz9lXbq6zSRJrEkCPxaGq.
+2025-07-30T11:09:49.133Z: [Auth] Incoming password: 8707abCD#
+2025-07-30T11:09:49.271Z: [Auth] bcrypt.compare result for shashanksingh8707@gmail.com: true
+2025-07-30T11:09:49.275Z: [Auth] User logged in successfully: shashanksingh8707@gmail.com, ID: 68776b9bbe7e3eb279f9b2e0
+2025-07-30T11:09:49.275Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmI5YmJlN2UzZWIyNzlmOWIyZTAiLCJlbWFpbCI6InNoYXNoYW5rc2luZ2g4NzA3QGdtYWlsLmNvbSIsIm5hbWUiOiJTaGFzaGFuayBTaW5naCIsInN1YnNjcmlwdGlvblN0YXR1cyI6ImZyZWUiLCJyb2xlIjoidXNlciIsImlhdCI6MTc1Mzg3Mzc4OSwiZXhwIjoxNzUzOTYwMTg5fQ.GEW6QMHQYlhtXJL-Xv1IbknFedpxgohXdtKL_V5FFyY
+2025-07-30T11:12:05.034Z: [Auth] Login attempt for email: shashanksingh8707@gmail.com
+2025-07-30T11:12:05.074Z: [Auth] Stored hash for shashanksingh8707@gmail.com: $2b$10$OsYz.CCfRtyvjBz2FOPsm.10.uep8JqPz9lXbq6zSRJrEkCPxaGq.
+2025-07-30T11:12:05.075Z: [Auth] Incoming password: 8707abCD#
+2025-07-30T11:12:05.195Z: [Auth] bcrypt.compare result for shashanksingh8707@gmail.com: true
+2025-07-30T11:12:05.197Z: [Auth] User logged in successfully: shashanksingh8707@gmail.com, ID: 68776b9bbe7e3eb279f9b2e0
+2025-07-30T11:12:05.197Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmI5YmJlN2UzZWIyNzlmOWIyZTAiLCJlbWFpbCI6InNoYXNoYW5rc2luZ2g4NzA3QGdtYWlsLmNvbSIsIm5hbWUiOiJTaGFzaGFuayBTaW5naCIsInN1YnNjcmlwdGlvblN0YXR1cyI6ImZyZWUiLCJyb2xlIjoidXNlciIsImlhdCI6MTc1Mzg3MzkyNSwiZXhwIjoxNzUzOTYwMzI1fQ.bqrv3E08Ekx-hj2qZe4yL97_38wkbJW8Rlbhjo3dnsw
+2025-07-30T11:19:03.750Z: [Auth] Login attempt for email: shashanksingh8707@gmail.com
+2025-07-30T11:19:03.796Z: [Auth] Stored hash for shashanksingh8707@gmail.com: $2b$10$OsYz.CCfRtyvjBz2FOPsm.10.uep8JqPz9lXbq6zSRJrEkCPxaGq.
+2025-07-30T11:19:03.797Z: [Auth] Incoming password: 8707abCD#
+2025-07-30T11:19:03.912Z: [Auth] bcrypt.compare result for shashanksingh8707@gmail.com: true
+2025-07-30T11:19:03.915Z: [Auth] User logged in successfully: shashanksingh8707@gmail.com, ID: 68776b9bbe7e3eb279f9b2e0
+2025-07-30T11:19:03.915Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmI5YmJlN2UzZWIyNzlmOWIyZTAiLCJlbWFpbCI6InNoYXNoYW5rc2luZ2g4NzA3QGdtYWlsLmNvbSIsIm5hbWUiOiJTaGFzaGFuayBTaW5naCIsInN1YnNjcmlwdGlvblN0YXR1cyI6ImZyZWUiLCJyb2xlIjoidXNlciIsImlhdCI6MTc1Mzg3NDM0MywiZXhwIjoxNzUzOTYwNzQzfQ.xe5pYGgnwFTbgVrtGI1TKHTPa17IsmwbhovU67S05qI
+2025-07-30T11:24:04.131Z: --- Server started and logger is working ---
+2025-07-30T11:33:20.662Z: --- Server started and logger is working ---
+2025-07-30T11:33:35.846Z: [Auth] Login attempt for email: shashanksingh8707@gmail.com
+2025-07-30T11:33:35.918Z: [Auth] Stored hash for shashanksingh8707@gmail.com: $2b$10$OsYz.CCfRtyvjBz2FOPsm.10.uep8JqPz9lXbq6zSRJrEkCPxaGq.
+2025-07-30T11:33:35.919Z: [Auth] Incoming password: 8707abCD#
+2025-07-30T11:33:36.077Z: [Auth] bcrypt.compare result for shashanksingh8707@gmail.com: true
+2025-07-30T11:33:36.082Z: [Auth] User logged in successfully: shashanksingh8707@gmail.com, ID: 68776b9bbe7e3eb279f9b2e0
+2025-07-30T11:33:36.082Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmI5YmJlN2UzZWIyNzlmOWIyZTAiLCJlbWFpbCI6InNoYXNoYW5rc2luZ2g4NzA3QGdtYWlsLmNvbSIsIm5hbWUiOiJTaGFzaGFuayBTaW5naCIsInN1YnNjcmlwdGlvblN0YXR1cyI6ImZyZWUiLCJyb2xlIjoidXNlciIsImlhdCI6MTc1Mzg3NTIxNiwiZXhwIjoxNzUzOTYxNjE2fQ.aYQrtmmNECM3NjrF883ZZhjWWKfz8yx6tXBPCCUWQvs
+2025-07-30T11:45:37.519Z: --- Server started and logger is working ---
+2025-07-30T11:45:46.471Z: [Auth] Login attempt for email: shashanksingh8707@gmail.com
+2025-07-30T11:45:46.561Z: [Auth] Stored hash for shashanksingh8707@gmail.com: $2b$10$OsYz.CCfRtyvjBz2FOPsm.10.uep8JqPz9lXbq6zSRJrEkCPxaGq.
+2025-07-30T11:45:46.562Z: [Auth] Incoming password: 8707abCD#
+2025-07-30T11:45:46.741Z: [Auth] bcrypt.compare result for shashanksingh8707@gmail.com: true
+2025-07-30T11:45:46.746Z: [Auth] User logged in successfully: shashanksingh8707@gmail.com, ID: 68776b9bbe7e3eb279f9b2e0
+2025-07-30T11:45:46.746Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmI5YmJlN2UzZWIyNzlmOWIyZTAiLCJlbWFpbCI6InNoYXNoYW5rc2luZ2g4NzA3QGdtYWlsLmNvbSIsIm5hbWUiOiJTaGFzaGFuayBTaW5naCIsInN1YnNjcmlwdGlvblN0YXR1cyI6ImZyZWUiLCJyb2xlIjoidXNlciIsImlhdCI6MTc1Mzg3NTk0NiwiZXhwIjoxNzUzOTYyMzQ2fQ.MK_TjPt_1CsprPKJXZMLxXZ8abFzeCMEnzV-5LnQb5I
+2025-07-30T11:56:56.498Z: --- Server started and logger is working ---
+2025-07-30T12:06:55.091Z: --- Server started and logger is working ---
+2025-07-30T12:08:08.194Z: [Auth] Login attempt for email: shashanksingh8707@gmail.com
+2025-07-30T12:08:08.235Z: [Auth] Login failed: User not found for email shashanksingh8707@gmail.com.
+2025-07-30T12:08:09.713Z: [Auth] Login attempt for email: shashanksingh8707@gmail.com
+2025-07-30T12:08:09.753Z: [Auth] Login failed: User not found for email shashanksingh8707@gmail.com.
+2025-07-30T12:08:10.753Z: [Auth] Login attempt for email: shashanksingh8707@gmail.com
+2025-07-30T12:08:10.791Z: [Auth] Login failed: User not found for email shashanksingh8707@gmail.com.
+2025-07-30T12:08:12.657Z: [Auth] Login attempt for email: shashanksingh8707@gmail.com
+2025-07-30T12:08:12.697Z: [Auth] Login failed: User not found for email shashanksingh8707@gmail.com.
+2025-07-30T12:08:21.315Z: [Auth] Login attempt for email: shashanksingh8707@gmail.com
+2025-07-30T12:08:21.352Z: [Auth] Login failed: User not found for email shashanksingh8707@gmail.com.
+2025-07-30T12:08:55.424Z: [Auth] Login attempt for email: shashanksingh8707@gmail.com
+2025-07-30T12:08:55.480Z: [Auth] Login failed: User not found for email shashanksingh8707@gmail.com.
+2025-07-30T12:09:41.384Z: [Auth] Login attempt for email: shashanksingh8707@gmail.com
+2025-07-30T12:09:41.438Z: [Auth] Login failed: User not found for email shashanksingh8707@gmail.com.
+2025-07-30T12:09:42.074Z: [Auth] Login attempt for email: shashanksingh8707@gmail.com
+2025-07-30T12:09:42.115Z: [Auth] Login failed: User not found for email shashanksingh8707@gmail.com.
+2025-07-30T12:09:47.282Z: [Auth] Login attempt for email: shashanksingh8707@gmail.com
+2025-07-30T12:09:47.324Z: [Auth] Login failed: User not found for email shashanksingh8707@gmail.com.
+2025-07-30T12:10:11.726Z: --- Server started and logger is working ---
+2025-07-30T12:10:32.379Z: [Auth] Login attempt for email: shashanksingh8707@gmail.com
+2025-07-30T12:10:32.545Z: [Auth] Login failed: User not found for email shashanksingh8707@gmail.com.
+2025-07-30T12:12:57.575Z: [Auth] Login attempt for email: shashanksingh8707@gmail.com
+2025-07-30T12:12:57.613Z: [Auth] Login failed: User not found for email shashanksingh8707@gmail.com.
+2025-07-30T12:14:20.124Z: [Auth] Login attempt for email: shashanksingh8707@gmail.com
+2025-07-30T12:14:20.163Z: [Auth] Login failed: User not found for email shashanksingh8707@gmail.com.
+2025-07-30T12:15:03.771Z: [Auth] Login attempt for email: lulu@gmail.com
+2025-07-30T12:15:03.812Z: [Auth] Login failed: User not found for email lulu@gmail.com.
+2025-07-30T12:15:03.839Z: [Auth] Login attempt for email: lulu@gmail.com
+2025-07-30T12:15:03.877Z: [Auth] Login failed: User not found for email lulu@gmail.com.
+2025-07-30T12:15:04.672Z: [Auth] Login attempt for email: lulu@gmail.com
+2025-07-30T12:15:04.860Z: [Auth] Login failed: User not found for email lulu@gmail.com.
+2025-07-30T12:15:05.248Z: [Auth] Login attempt for email: lulu@gmail.com
+2025-07-30T12:15:05.286Z: [Auth] Login failed: User not found for email lulu@gmail.com.
+2025-07-30T12:15:05.314Z: [Auth] Login attempt for email: lulu@gmail.com
+2025-07-30T12:15:05.353Z: [Auth] Login failed: User not found for email lulu@gmail.com.
+2025-07-30T12:15:05.489Z: [Auth] Login attempt for email: lulu@gmail.com
+2025-07-30T12:15:05.531Z: [Auth] Login failed: User not found for email lulu@gmail.com.
+2025-07-30T12:15:05.664Z: [Auth] Login attempt for email: lulu@gmail.com
+2025-07-30T12:15:05.702Z: [Auth] Login failed: User not found for email lulu@gmail.com.
+2025-07-30T12:15:05.824Z: [Auth] Login attempt for email: lulu@gmail.com
+2025-07-30T12:15:05.861Z: [Auth] Login failed: User not found for email lulu@gmail.com.
+2025-07-30T12:15:05.967Z: [Auth] Login attempt for email: lulu@gmail.com
+2025-07-30T12:15:06.005Z: [Auth] Login failed: User not found for email lulu@gmail.com.
+2025-07-30T12:15:06.128Z: [Auth] Login attempt for email: lulu@gmail.com
+2025-07-30T12:15:06.170Z: [Auth] Login failed: User not found for email lulu@gmail.com.
+2025-07-30T12:15:06.296Z: [Auth] Login attempt for email: lulu@gmail.com
+2025-07-30T12:15:06.360Z: [Auth] Login failed: User not found for email lulu@gmail.com.
+2025-07-30T12:18:23.964Z: [Auth] Login attempt for email: lulu@gmail.com
+2025-07-30T12:18:24.013Z: [Auth] Login failed: User not found for email lulu@gmail.com.
+2025-07-30T12:18:27.120Z: [Auth] Login attempt for email: lulu@gmail.com
+2025-07-30T12:18:27.177Z: [Auth] Login failed: User not found for email lulu@gmail.com.
+2025-07-30T12:21:04.563Z: --- Server started and logger is working ---
+2025-07-30T12:22:05.869Z: [Auth] Login attempt for email: lulu@gmail.com
+2025-07-30T12:22:05.926Z: [Auth] Login failed: User not found for email lulu@gmail.com.
+2025-07-30T12:22:20.511Z: [Auth] Login attempt for email: lulu@gmail.com
+2025-07-30T12:22:20.555Z: [Auth] Login failed: User not found for email lulu@gmail.com.
+2025-07-30T12:26:08.015Z: --- Server started and logger is working ---
+2025-07-30T12:26:19.934Z: [Auth] Login attempt for email: lulu@gmail.com
+2025-07-30T12:26:20.207Z: [Auth] Login failed: User not found for email lulu@gmail.com.
+2025-07-30T12:34:37.024Z: --- Server started and logger is working ---
+2025-07-30T12:35:02.115Z: [Auth] Login attempt for email: lulu@gmail.com
+2025-07-30T12:35:02.179Z: [Auth] Login failed: User not found for email lulu@gmail.com.
+2025-07-30T12:44:13.069Z: --- Server started and logger is working ---
+2025-07-30T12:44:32.830Z: [Auth] Login attempt for email: lulu@gmail.com
+2025-07-30T12:44:32.894Z: [Auth] Stored hash for lulu@gmail.com: $2b$10$CV8AWRNMFGT438qh53E8BOV4l1YzHOT/PaVdvnLbzRK8x2hpOgcJC
+2025-07-30T12:44:32.894Z: [Auth] Incoming password: 1234abCD#
+2025-07-30T12:44:33.041Z: [Auth] bcrypt.compare result for lulu@gmail.com: true
+2025-07-30T12:44:33.046Z: [Auth] User logged in successfully: lulu@gmail.com, ID: 68776b32be7e3eb279f9b2db
+2025-07-30T12:44:33.046Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmIzMmJlN2UzZWIyNzlmOWIyZGIiLCJlbWFpbCI6Imx1bHVAZ21haWwuY29tIiwibmFtZSI6IlBhbmthaiBTaGFybWEiLCJzdWJzY3JpcHRpb25TdGF0dXMiOiJmcmVlIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NTM4Nzk0NzMsImV4cCI6MTc1Mzk2NTg3M30.tDTCJJQz1Z3LKMj0H4EG6N9ihWTAaze4b4imtH21OXU
+2025-07-30T13:06:27.393Z: --- Server started and logger is working ---
+2025-07-30T13:08:34.303Z: [Auth] Login attempt for email: lulu@gmail.com
+2025-07-30T13:08:34.346Z: [Auth] Stored hash for lulu@gmail.com: $2b$10$CV8AWRNMFGT438qh53E8BOV4l1YzHOT/PaVdvnLbzRK8x2hpOgcJC
+2025-07-30T13:08:34.347Z: [Auth] Incoming password: 1234abCD#
+2025-07-30T13:08:34.482Z: [Auth] bcrypt.compare result for lulu@gmail.com: true
+2025-07-30T13:08:34.485Z: [Auth] User logged in successfully: lulu@gmail.com, ID: 68776b32be7e3eb279f9b2db
+2025-07-30T13:08:34.485Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmIzMmJlN2UzZWIyNzlmOWIyZGIiLCJlbWFpbCI6Imx1bHVAZ21haWwuY29tIiwibmFtZSI6IlBhbmthaiBTaGFybWEiLCJzdWJzY3JpcHRpb25TdGF0dXMiOiJmcmVlIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NTM4ODA5MTQsImV4cCI6MTc1Mzk2NzMxNH0.1kAwzg0JjgN3rQGWT8CWl5UE9g2Lp8TvL3e63Mjeupc
+2025-07-30T13:53:23.558Z: --- Server started and logger is working ---
+2025-07-30T16:18:54.763Z: --- Server started and logger is working ---
+2025-07-30T16:25:36.849Z: --- Server started and logger is working ---
+2025-07-30T16:27:47.440Z: --- Server started and logger is working ---
+2025-07-30T16:29:09.930Z: --- Server started and logger is working ---
+2025-07-30T16:34:23.287Z: --- Server started and logger is working ---
+2025-07-30T16:43:09.273Z: --- Server started and logger is working ---
+2025-07-30T16:47:31.225Z: --- Server started and logger is working ---
+2025-07-30T16:52:07.184Z: --- Server started and logger is working ---
+2025-07-30T16:57:46.205Z: [Auth] Login attempt for email: lulu@gmail.com
+2025-07-30T16:57:46.266Z: [Auth] Incoming password: 1234abCD#
+2025-07-30T16:57:46.265Z: [Auth] Stored hash for lulu@gmail.com: $2b$10$CV8AWRNMFGT438qh53E8BOV4l1YzHOT/PaVdvnLbzRK8x2hpOgcJC
+2025-07-30T16:57:46.390Z: [Auth] bcrypt.compare result for lulu@gmail.com: true
+2025-07-30T16:57:46.395Z: [Auth] User logged in successfully: lulu@gmail.com, ID: 68776b32be7e3eb279f9b2db
+2025-07-30T16:57:46.395Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmIzMmJlN2UzZWIyNzlmOWIyZGIiLCJlbWFpbCI6Imx1bHVAZ21haWwuY29tIiwibmFtZSI6IlBhbmthaiBTaGFybWEiLCJzdWJzY3JpcHRpb25TdGF0dXMiOiJmcmVlIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NTM4OTQ2NjYsImV4cCI6MTc1Mzk4MTA2Nn0.BA0hKDHhDz0-mYTKesBnz62EtDViy7IcG5fPcVxQFNs
+2025-07-30T17:40:50.616Z: [Auth] Login attempt for email: shashanksingh8707@gmail.com
+2025-07-30T17:40:50.668Z: [Auth] Stored hash for shashanksingh8707@gmail.com: $2b$10$OsYz.CCfRtyvjBz2FOPsm.10.uep8JqPz9lXbq6zSRJrEkCPxaGq.
+2025-07-30T17:40:50.668Z: [Auth] Incoming password: 1234abCD#
+2025-07-30T17:40:50.781Z: [Auth] bcrypt.compare result for shashanksingh8707@gmail.com: false
+2025-07-30T17:40:50.781Z: [Auth] Login failed: Incorrect password for email shashanksingh8707@gmail.com.
+2025-07-30T17:41:03.581Z: [Auth] Login attempt for email: shashanksingh8707@gmail.com
+2025-07-30T17:41:03.634Z: [Auth] Stored hash for shashanksingh8707@gmail.com: $2b$10$OsYz.CCfRtyvjBz2FOPsm.10.uep8JqPz9lXbq6zSRJrEkCPxaGq.
+2025-07-30T17:41:03.635Z: [Auth] Incoming password: 1234abCD#
+2025-07-30T17:41:03.747Z: [Auth] bcrypt.compare result for shashanksingh8707@gmail.com: false
+2025-07-30T17:41:03.747Z: [Auth] Login failed: Incorrect password for email shashanksingh8707@gmail.com.
+2025-07-30T17:41:14.109Z: [Auth] Login attempt for email: shashank@gmail.com
+2025-07-30T17:41:14.149Z: [Auth] Login failed: User not found for email shashank@gmail.com.
+2025-07-30T17:41:49.630Z: --- Register route hit ---
+2025-07-30T17:41:49.631Z: [Auth] Register attempt for email: shashanksingh9796@gmail.com
+2025-07-30T17:41:49.874Z: [Auth] User registered successfully: shashanksingh9796@gmail.com, ID: 688a595de62d567e6eabbeef
+2025-07-30T17:41:49.876Z: [Auth] New user object: {"name":"Prateek Singh","email":"shashanksingh9796@gmail.com","password":"$2b$10$FJdfG/UK.gIMuc/vXVee9.QqfrL.I4VWJZPuooMAa6l8ivXl1MGju","phoneNumber":"9219331120","subscriptionStatus":"free","quizResultSummary":"No quiz results yet.","psychometricReport":null,"totalSkills":0,"completedSkills":0,"timelineEvents":0,"referralBalance":0,"unreadAlerts":0,"resumes":[],"role":"user","skillPoints":0,"badges":[],"_id":"688a595de62d567e6eabbeef","quizHistory":[],"counsellorHistory":[],"trackedSkills":[],"createdAt":"2025-07-30T17:41:49.682Z","updatedAt":"2025-07-30T17:41:49.682Z","__v":0}
+2025-07-30T17:41:49.881Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODhhNTk1ZGU2MmQ1NjdlNmVhYmJlZWYiLCJlbWFpbCI6InNoYXNoYW5rc2luZ2g5Nzk2QGdtYWlsLmNvbSIsIm5hbWUiOiJQcmF0ZWVrIFNpbmdoIiwic3Vic2NyaXB0aW9uU3RhdHVzIjoiZnJlZSIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzUzODk3MzA5LCJleHAiOjE3NTM5ODM3MDl9.h_7C-bp8IAD_ErxMXmt7HBYAxmT7GJeuXidI6K8CYps
+2025-07-30T18:28:53.470Z: --- Server started and logger is working ---
+2025-07-30T18:35:37.374Z: --- Server started and logger is working ---
+2025-07-31T06:38:44.858Z: --- Server started and logger is working ---
+2025-07-31T10:00:17.080Z: --- Server started and logger is working ---
+2025-07-31T12:20:18.633Z: [Auth] Login attempt for email: garjutechnologies@gmail.com
+2025-07-31T12:20:18.960Z: [Auth] Login failed: User not found for email garjutechnologies@gmail.com.
+2025-07-31T12:20:23.895Z: [Auth] Login attempt for email: lulu@gmail.com
+2025-07-31T12:20:23.947Z: [Auth] Stored hash for lulu@gmail.com: $2b$10$CV8AWRNMFGT438qh53E8BOV4l1YzHOT/PaVdvnLbzRK8x2hpOgcJC
+2025-07-31T12:20:23.947Z: [Auth] Incoming password: 1234abCD#
+2025-07-31T12:20:24.075Z: [Auth] bcrypt.compare result for lulu@gmail.com: true
+2025-07-31T12:20:24.078Z: [Auth] User logged in successfully: lulu@gmail.com, ID: 68776b32be7e3eb279f9b2db
+2025-07-31T12:20:24.079Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmIzMmJlN2UzZWIyNzlmOWIyZGIiLCJlbWFpbCI6Imx1bHVAZ21haWwuY29tIiwibmFtZSI6IlBhbmthaiBTaGFybWEiLCJzdWJzY3JpcHRpb25TdGF0dXMiOiJmcmVlIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NTM5NjQ0MjQsImV4cCI6MTc1NDA1MDgyNH0.YANKPbP88bFNvBck_TbfVf_dJ8Gi1vdUmSgtBMOmQUE
+2025-07-31T17:25:46.710Z: --- Server started and logger is working ---
+2025-07-31T17:47:18.854Z: --- Server started and logger is working ---
+2025-07-31T17:50:06.309Z: --- Server started and logger is working ---
+2025-07-31T17:51:54.283Z: --- Server started and logger is working ---
+2025-07-31T17:55:13.160Z: --- Server started and logger is working ---
+2025-07-31T18:12:26.638Z: --- Server started and logger is working ---
+2025-07-31T18:14:09.370Z: --- Server started and logger is working ---
+2025-07-31T18:18:20.505Z: --- Server started and logger is working ---
+2025-07-31T18:21:45.736Z: --- Server started and logger is working ---
+2025-07-31T18:25:26.452Z: --- Server started and logger is working ---
+2025-08-01T15:51:15.812Z: --- Server started and logger is working ---
+2025-08-01T15:51:51.177Z: [Auth] Login attempt for email: lulu@gmail.com
+2025-08-01T15:51:51.248Z: [Auth] Stored hash for lulu@gmail.com: $2b$10$CV8AWRNMFGT438qh53E8BOV4l1YzHOT/PaVdvnLbzRK8x2hpOgcJC
+2025-08-01T15:51:51.249Z: [Auth] Incoming password: 1234abCD#
+2025-08-01T15:51:51.407Z: [Auth] bcrypt.compare result for lulu@gmail.com: true
+2025-08-01T15:51:51.412Z: [Auth] User logged in successfully: lulu@gmail.com, ID: 68776b32be7e3eb279f9b2db
+2025-08-01T15:51:51.412Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmIzMmJlN2UzZWIyNzlmOWIyZGIiLCJlbWFpbCI6Imx1bHVAZ21haWwuY29tIiwibmFtZSI6IlBhbmthaiBTaGFybWEiLCJzdWJzY3JpcHRpb25TdGF0dXMiOiJmcmVlIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NTQwNjM1MTEsImV4cCI6MTc1NDE0OTkxMX0.UI-IKjo6qzk5JQ794-oTsMU9qrIUAA7Zl6EvB2wImQA
+2025-08-01T17:04:16.466Z: --- Server started and logger is working ---
+2025-08-01T17:14:45.404Z: --- Server started and logger is working ---
+2025-08-01T17:22:51.962Z: --- Server started and logger is working ---
+2025-08-01T17:32:18.865Z: --- Server started and logger is working ---
+2025-08-03T11:21:36.157Z: --- Server started and logger is working ---
+2025-08-03T11:23:22.208Z: [Auth] Login attempt for email: garjutechnologies@gmail.com
+2025-08-03T11:23:22.268Z: [Auth] Login failed: User not found for email garjutechnologies@gmail.com.
+2025-08-03T11:23:27.726Z: [Auth] Login attempt for email: lulu@gmail.com
+2025-08-03T11:23:27.794Z: [Auth] Stored hash for lulu@gmail.com: $2b$10$CV8AWRNMFGT438qh53E8BOV4l1YzHOT/PaVdvnLbzRK8x2hpOgcJC
+2025-08-03T11:23:27.794Z: [Auth] Incoming password: 1234abCD#
+2025-08-03T11:23:28.030Z: [Auth] bcrypt.compare result for lulu@gmail.com: true
+2025-08-03T11:23:28.039Z: [Auth] User logged in successfully: lulu@gmail.com, ID: 68776b32be7e3eb279f9b2db
+2025-08-03T11:23:28.039Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmIzMmJlN2UzZWIyNzlmOWIyZGIiLCJlbWFpbCI6Imx1bHVAZ21haWwuY29tIiwibmFtZSI6IlBhbmthaiBTaGFybWEiLCJzdWJzY3JpcHRpb25TdGF0dXMiOiJmcmVlIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NTQyMjAyMDgsImV4cCI6MTc1NDMwNjYwOH0.EwBi1s1FW4AZlePnzctKkGZGPbOnOKwwE15NvX112Mg
+2025-08-03T13:06:49.854Z: --- Register route hit ---
+2025-08-03T13:06:49.856Z: [Auth] Register attempt for email: garjutechnologies@gmail.com
+2025-08-03T13:06:50.080Z: [Auth] User registered successfully: garjutechnologies@gmail.com, ID: 688f5ee9dbcecfdc21ef8ded
+2025-08-03T13:06:50.081Z: [Auth] New user object: {"name":"Garju Technologies","email":"garjutechnologies@gmail.com","password":"$2b$10$YSMpX.8IQ1NnRYcX.05/tOvIDXB34B7MRmLOhAK3Q4nApj09R58m6","phoneNumber":"7844985832","subscriptionStatus":"free","quizResultSummary":"No quiz results yet.","psychometricReport":null,"totalSkills":0,"completedSkills":0,"timelineEvents":0,"referralBalance":0,"unreadAlerts":0,"resumes":[],"role":"user","skillPoints":0,"badges":[],"_id":"688f5ee9dbcecfdc21ef8ded","quizHistory":[],"counsellorHistory":[],"trackedSkills":[],"createdAt":"2025-08-03T13:06:49.915Z","updatedAt":"2025-08-03T13:06:49.915Z","__v":0}
+2025-08-03T13:06:50.084Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODhmNWVlOWRiY2VjZmRjMjFlZjhkZWQiLCJlbWFpbCI6Imdhcmp1dGVjaG5vbG9naWVzQGdtYWlsLmNvbSIsIm5hbWUiOiJHYXJqdSBUZWNobm9sb2dpZXMiLCJzdWJzY3JpcHRpb25TdGF0dXMiOiJmcmVlIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NTQyMjY0MTAsImV4cCI6MTc1NDMxMjgxMH0.DhCDSQ_tFVjAGS8_hq8P9fRw5zZIdUYyvw9352Tf3WA
+2025-08-03T17:05:44.264Z: --- Server started and logger is working ---
+2025-08-03T17:17:30.240Z: --- Server started and logger is working ---
+2025-08-04T17:23:09.682Z: --- Server started and logger is working ---
+2025-08-04T17:23:24.964Z: [Auth] Login attempt for email: lulu@gmail.com
+2025-08-04T17:23:25.051Z: [Auth] Stored hash for lulu@gmail.com: $2b$10$CV8AWRNMFGT438qh53E8BOV4l1YzHOT/PaVdvnLbzRK8x2hpOgcJC
+2025-08-04T17:23:25.051Z: [Auth] Incoming password: 1234abCD#
+2025-08-04T17:23:25.205Z: [Auth] bcrypt.compare result for lulu@gmail.com: true
+2025-08-04T17:23:25.210Z: [Auth] User logged in successfully: lulu@gmail.com, ID: 68776b32be7e3eb279f9b2db
+2025-08-04T17:23:25.210Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmIzMmJlN2UzZWIyNzlmOWIyZGIiLCJlbWFpbCI6Imx1bHVAZ21haWwuY29tIiwibmFtZSI6IlBhbmthaiBTaGFybWEiLCJzdWJzY3JpcHRpb25TdGF0dXMiOiJmcmVlIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NTQzMjgyMDUsImV4cCI6MTc1NDQxNDYwNX0.dEBdiepvIvSORFPxJfC0IiZZ98yd6Ez9uSZseC6h3bM
+2025-08-04T17:48:40.727Z: --- Server started and logger is working ---
+2025-08-05T07:38:37.627Z: [Auth] Login attempt for email: shashanksingh9796@gmail.com
+2025-08-05T07:38:38.368Z: [Auth] Stored hash for shashanksingh9796@gmail.com: $2b$10$FJdfG/UK.gIMuc/vXVee9.QqfrL.I4VWJZPuooMAa6l8ivXl1MGju
+2025-08-05T07:38:38.369Z: [Auth] Incoming password: 1234abCD#
+2025-08-05T07:38:38.527Z: [Auth] bcrypt.compare result for shashanksingh9796@gmail.com: true
+2025-08-05T07:38:38.530Z: [Auth] User logged in successfully: shashanksingh9796@gmail.com, ID: 688a595de62d567e6eabbeef
+2025-08-05T07:38:38.530Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODhhNTk1ZGU2MmQ1NjdlNmVhYmJlZWYiLCJlbWFpbCI6InNoYXNoYW5rc2luZ2g5Nzk2QGdtYWlsLmNvbSIsIm5hbWUiOiJQcmF0ZWVrIFNpbmdoIiwic3Vic2NyaXB0aW9uU3RhdHVzIjoiZnJlZSIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzU0Mzc5NTE4LCJleHAiOjE3NTQ0NjU5MTh9.jGkOrlNcyyKdSECfE-YIDtmlk1GBElhY5Dniez9kFvg
+2025-08-05T09:01:44.297Z: --- Server started and logger is working ---
+2025-08-05T11:26:26.266Z: --- Server started and logger is working ---
+2025-08-06T10:40:24.593Z: --- Server started and logger is working ---
+2025-08-06T12:29:11.017Z: [Auth] Login attempt for email: lulu@gmail.com
+2025-08-06T12:29:11.115Z: [Auth] Stored hash for lulu@gmail.com: $2b$10$CV8AWRNMFGT438qh53E8BOV4l1YzHOT/PaVdvnLbzRK8x2hpOgcJC
+2025-08-06T12:29:11.116Z: [Auth] Incoming password: 1234abCD#
+2025-08-06T12:29:11.408Z: [Auth] bcrypt.compare result for lulu@gmail.com: true
+2025-08-06T12:29:11.418Z: [Auth] User logged in successfully: lulu@gmail.com, ID: 68776b32be7e3eb279f9b2db
+2025-08-06T12:29:11.418Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmIzMmJlN2UzZWIyNzlmOWIyZGIiLCJlbWFpbCI6Imx1bHVAZ21haWwuY29tIiwibmFtZSI6IlBhbmthaiBTaGFybWEiLCJzdWJzY3JpcHRpb25TdGF0dXMiOiJmcmVlIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NTQ0ODMzNTEsImV4cCI6MTc1NDU2OTc1MX0.5xmxCXy19AQ_W5T7NlrKIxaj-E6ifFgHFMZ6BGzwALc
+2025-08-06T12:31:23.394Z: --- Server started and logger is working ---
+2025-08-06T15:16:30.116Z: [Auth] Login attempt for email: lulu@gmail.com
+2025-08-06T15:16:30.166Z: [Auth] Stored hash for lulu@gmail.com: $2b$10$CV8AWRNMFGT438qh53E8BOV4l1YzHOT/PaVdvnLbzRK8x2hpOgcJC
+2025-08-06T15:16:30.166Z: [Auth] Incoming password: 1234abCD#
+2025-08-06T15:16:30.293Z: [Auth] bcrypt.compare result for lulu@gmail.com: true
+2025-08-06T15:16:30.299Z: [Auth] User logged in successfully: lulu@gmail.com, ID: 68776b32be7e3eb279f9b2db
+2025-08-06T15:16:30.299Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmIzMmJlN2UzZWIyNzlmOWIyZGIiLCJlbWFpbCI6Imx1bHVAZ21haWwuY29tIiwibmFtZSI6IlBhbmthaiBTaGFybWEiLCJzdWJzY3JpcHRpb25TdGF0dXMiOiJmcmVlIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NTQ0OTMzOTAsImV4cCI6MTc1NDU3OTc5MH0.PwhTzZoIrtFEyr2WOgIelT89uwmbY91StPq-WuRBVIo
+2025-08-06T17:30:48.012Z: --- Server started and logger is working ---
+2025-08-06T17:46:38.075Z: --- Server started and logger is working ---
+2025-08-07T06:01:31.623Z: [Auth] Login attempt for email: lulu@gmail.com
+2025-08-07T06:01:32.407Z: [Auth] Stored hash for lulu@gmail.com: $2b$10$CV8AWRNMFGT438qh53E8BOV4l1YzHOT/PaVdvnLbzRK8x2hpOgcJC
+2025-08-07T06:01:32.408Z: [Auth] Incoming password: 1234abCD#
+2025-08-07T06:01:32.638Z: [Auth] bcrypt.compare result for lulu@gmail.com: true
+2025-08-07T06:01:32.645Z: [Auth] User logged in successfully: lulu@gmail.com, ID: 68776b32be7e3eb279f9b2db
+2025-08-07T06:01:32.646Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmIzMmJlN2UzZWIyNzlmOWIyZGIiLCJlbWFpbCI6Imx1bHVAZ21haWwuY29tIiwibmFtZSI6IlBhbmthaiBTaGFybWEiLCJzdWJzY3JpcHRpb25TdGF0dXMiOiJmcmVlIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NTQ1NDY0OTIsImV4cCI6MTc1NDYzMjg5Mn0.F7mlbuOzbY3vCXpPBw9G3HEC3VEL0OHuoe6XtSAsIjY
+2025-08-07T10:21:33.331Z: --- Server started and logger is working ---
+2025-08-07T17:43:54.728Z: --- Server started and logger is working ---
+2025-08-08T07:33:54.911Z: [Auth] Login attempt for email: lulu@gmail.com
+2025-08-08T07:33:55.361Z: [Auth] Stored hash for lulu@gmail.com: $2b$10$CV8AWRNMFGT438qh53E8BOV4l1YzHOT/PaVdvnLbzRK8x2hpOgcJC
+2025-08-08T07:33:55.362Z: [Auth] Incoming password: 1234abCD#
+2025-08-08T07:33:55.579Z: [Auth] bcrypt.compare result for lulu@gmail.com: true
+2025-08-08T07:33:55.584Z: [Auth] User logged in successfully: lulu@gmail.com, ID: 68776b32be7e3eb279f9b2db
+2025-08-08T07:33:55.584Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmIzMmJlN2UzZWIyNzlmOWIyZGIiLCJlbWFpbCI6Imx1bHVAZ21haWwuY29tIiwibmFtZSI6IlBhbmthaiBTaGFybWEiLCJzdWJzY3JpcHRpb25TdGF0dXMiOiJmcmVlIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NTQ2Mzg0MzUsImV4cCI6MTc1NDcyNDgzNX0.1NTCsjP3BwchlUK4oUkTPheBkbUMPeCiyCvTVKona3M
+2025-08-12T10:51:40.146Z: [Auth] Login attempt for email: shashanksingh9796@gmail.com
+2025-08-12T10:51:40.221Z: [Auth] Stored hash for shashanksingh9796@gmail.com: $2b$10$FJdfG/UK.gIMuc/vXVee9.QqfrL.I4VWJZPuooMAa6l8ivXl1MGju
+2025-08-12T10:51:40.222Z: [Auth] Incoming password: 1234abCD#
+2025-08-12T10:51:40.450Z: [Auth] bcrypt.compare result for shashanksingh9796@gmail.com: true
+2025-08-12T10:51:40.456Z: [Auth] User logged in successfully: shashanksingh9796@gmail.com, ID: 688a595de62d567e6eabbeef
+2025-08-12T10:51:40.457Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODhhNTk1ZGU2MmQ1NjdlNmVhYmJlZWYiLCJlbWFpbCI6InNoYXNoYW5rc2luZ2g5Nzk2QGdtYWlsLmNvbSIsIm5hbWUiOiJQcmF0ZWVrIFNpbmdoIiwic3Vic2NyaXB0aW9uU3RhdHVzIjoiZnJlZSIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzU0OTk1OTAwLCJleHAiOjE3NTUwODIzMDB9.i-jSgK2jGCDTblFmiNVYnnK0CONnonElc360zqb16Vg
+2025-08-12T13:09:47.092Z: [Auth] Login attempt for email: shashanksingh9796@gmail.com
+2025-08-12T13:09:47.141Z: [Auth] Stored hash for shashanksingh9796@gmail.com: $2b$10$FJdfG/UK.gIMuc/vXVee9.QqfrL.I4VWJZPuooMAa6l8ivXl1MGju
+2025-08-12T13:09:47.142Z: [Auth] Incoming password: 1234abCD#
+2025-08-12T13:09:47.381Z: [Auth] bcrypt.compare result for shashanksingh9796@gmail.com: true
+2025-08-12T13:09:47.387Z: [Auth] User logged in successfully: shashanksingh9796@gmail.com, ID: 688a595de62d567e6eabbeef
+2025-08-12T13:09:47.387Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODhhNTk1ZGU2MmQ1NjdlNmVhYmJlZWYiLCJlbWFpbCI6InNoYXNoYW5rc2luZ2g5Nzk2QGdtYWlsLmNvbSIsIm5hbWUiOiJQcmF0ZWVrIFNpbmdoIiwic3Vic2NyaXB0aW9uU3RhdHVzIjoiZnJlZSIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzU1MDA0MTg3LCJleHAiOjE3NTUwOTA1ODd9.cHBJ1wMbD7cJd-hgLvkfJnppzeCXU13I7yDrGr0hz8c
+2025-08-13T08:56:31.320Z: --- Server started and logger is working ---
+2025-08-13T12:03:16.359Z: [Auth] Login attempt for email: shashanksingh9796@gmail.com
+2025-08-13T12:03:16.434Z: [Auth] Stored hash for shashanksingh9796@gmail.com: $2b$10$FJdfG/UK.gIMuc/vXVee9.QqfrL.I4VWJZPuooMAa6l8ivXl1MGju
+2025-08-13T12:03:16.434Z: [Auth] Incoming password: 1234abCD#
+2025-08-13T12:03:16.720Z: [Auth] bcrypt.compare result for shashanksingh9796@gmail.com: true
+2025-08-13T12:03:16.737Z: [Auth] User logged in successfully: shashanksingh9796@gmail.com, ID: 688a595de62d567e6eabbeef
+2025-08-13T12:03:16.737Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODhhNTk1ZGU2MmQ1NjdlNmVhYmJlZWYiLCJlbWFpbCI6InNoYXNoYW5rc2luZ2g5Nzk2QGdtYWlsLmNvbSIsIm5hbWUiOiJQcmF0ZWVrIFNpbmdoIiwic3Vic2NyaXB0aW9uU3RhdHVzIjoiZnJlZSIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzU1MDg2NTk2LCJleHAiOjE3NTUxNzI5OTZ9.5F1uvhZt84nhGYo4UwzGFdzRTigiz0srANAelcJYIT0
+2025-08-13T17:11:24.735Z: [Auth] Login attempt for email: lulu@gmail.com
+2025-08-13T17:11:24.797Z: [Auth] Stored hash for lulu@gmail.com: $2b$10$CV8AWRNMFGT438qh53E8BOV4l1YzHOT/PaVdvnLbzRK8x2hpOgcJC
+2025-08-13T17:11:24.798Z: [Auth] Incoming password: 1234abCD#
+2025-08-13T17:11:25.129Z: [Auth] bcrypt.compare result for lulu@gmail.com: true
+2025-08-13T17:11:25.134Z: [Auth] User logged in successfully: lulu@gmail.com, ID: 68776b32be7e3eb279f9b2db
+2025-08-13T17:11:25.134Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmIzMmJlN2UzZWIyNzlmOWIyZGIiLCJlbWFpbCI6Imx1bHVAZ21haWwuY29tIiwibmFtZSI6IlBhbmthaiBTaGFybWEiLCJzdWJzY3JpcHRpb25TdGF0dXMiOiJmcmVlIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NTUxMDUwODUsImV4cCI6MTc1NTE5MTQ4NX0.qChVNfmReKtv2r8OpCR3lMMuT6SMEeocUbf0ly_b76U
+2025-08-15T07:08:38.452Z: [Auth] Login attempt for email: lulu@gmail.com
+2025-08-15T07:08:38.825Z: [Auth] Stored hash for lulu@gmail.com: $2b$10$CV8AWRNMFGT438qh53E8BOV4l1YzHOT/PaVdvnLbzRK8x2hpOgcJC
+2025-08-15T07:08:38.827Z: [Auth] Incoming password: 1234abCD#
+2025-08-15T07:08:39.131Z: [Auth] bcrypt.compare result for lulu@gmail.com: true
+2025-08-15T07:08:39.142Z: [Auth] User logged in successfully: lulu@gmail.com, ID: 68776b32be7e3eb279f9b2db
+2025-08-15T07:08:39.143Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmIzMmJlN2UzZWIyNzlmOWIyZGIiLCJlbWFpbCI6Imx1bHVAZ21haWwuY29tIiwibmFtZSI6IlBhbmthaiBTaGFybWEiLCJzdWJzY3JpcHRpb25TdGF0dXMiOiJmcmVlIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NTUyNDE3MTksImV4cCI6MTc1NTMyODExOX0.dHfSqtEjjFPMkpEm3iBs5NvBlTK7RSu1Ul8gZaZlcJg
+2025-08-15T07:28:17.790Z: [Auth] Login attempt for email: lulu@gmail.com
+2025-08-15T07:28:17.897Z: [Auth] Stored hash for lulu@gmail.com: $2b$10$CV8AWRNMFGT438qh53E8BOV4l1YzHOT/PaVdvnLbzRK8x2hpOgcJC
+2025-08-15T07:28:17.897Z: [Auth] Incoming password: 1234abCD#
+2025-08-15T07:28:18.189Z: [Auth] bcrypt.compare result for lulu@gmail.com: true
+2025-08-15T07:28:18.200Z: [Auth] User logged in successfully: lulu@gmail.com, ID: 68776b32be7e3eb279f9b2db
+2025-08-15T07:28:18.200Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NmIzMmJlN2UzZWIyNzlmOWIyZGIiLCJlbWFpbCI6Imx1bHVAZ21haWwuY29tIiwibmFtZSI6IlBhbmthaiBTaGFybWEiLCJzdWJzY3JpcHRpb25TdGF0dXMiOiJmcmVlIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NTUyNDI4OTgsImV4cCI6MTc1NTMyOTI5OH0.a6k29X1rdTBESYvog1HABcWeN4Gi2vdg3VYBnMqZS_E
+2025-08-15T09:43:22.072Z: [Auth] Login attempt for email: shashanksingh9796@gmail.com
+2025-08-15T09:43:22.122Z: [Auth] Incoming password: 1234abCD#
+2025-08-15T09:43:22.122Z: [Auth] Stored hash for shashanksingh9796@gmail.com: $2b$10$FJdfG/UK.gIMuc/vXVee9.QqfrL.I4VWJZPuooMAa6l8ivXl1MGju
+2025-08-15T09:43:22.237Z: [Auth] bcrypt.compare result for shashanksingh9796@gmail.com: true
+2025-08-15T09:43:22.241Z: [Auth] User logged in successfully: shashanksingh9796@gmail.com, ID: 688a595de62d567e6eabbeef
+2025-08-15T09:43:22.241Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODhhNTk1ZGU2MmQ1NjdlNmVhYmJlZWYiLCJlbWFpbCI6InNoYXNoYW5rc2luZ2g5Nzk2QGdtYWlsLmNvbSIsIm5hbWUiOiJQcmF0ZWVrIFNpbmdoIiwic3Vic2NyaXB0aW9uU3RhdHVzIjoiZnJlZSIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzU1MjUxMDAyLCJleHAiOjE3NTUzMzc0MDJ9.5Ppd37usn42jxEgAFe2WZc59EfY5Jan2U8MXPWum8cs
+2025-08-15T10:54:15.424Z: [Auth] Login attempt for email: shashanksingh9796@gmail.com
+2025-08-15T10:54:15.472Z: [Auth] Stored hash for shashanksingh9796@gmail.com: $2b$10$FJdfG/UK.gIMuc/vXVee9.QqfrL.I4VWJZPuooMAa6l8ivXl1MGju
+2025-08-15T10:54:15.472Z: [Auth] Incoming password: 1234abCD#
+2025-08-15T10:54:15.592Z: [Auth] bcrypt.compare result for shashanksingh9796@gmail.com: true
+2025-08-15T10:54:15.596Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODhhNTk1ZGU2MmQ1NjdlNmVhYmJlZWYiLCJlbWFpbCI6InNoYXNoYW5rc2luZ2g5Nzk2QGdtYWlsLmNvbSIsIm5hbWUiOiJQcmF0ZWVrIFNpbmdoIiwic3Vic2NyaXB0aW9uU3RhdHVzIjoiZnJlZSIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzU1MjU1MjU1LCJleHAiOjE3NTUzNDE2NTV9.NGlkhoE_A3d-NxClww2iUw6NHSudmc7a3yJhPAhxExM
+2025-08-15T10:54:15.595Z: [Auth] User logged in successfully: shashanksingh9796@gmail.com, ID: 688a595de62d567e6eabbeef
+2025-08-15T11:25:39.977Z: [Auth] Login attempt for email: shashanksingh9796@gmail.com
+2025-08-15T11:25:40.464Z: [Auth] Incoming password: 1234abCD#
+2025-08-15T11:25:40.464Z: [Auth] Stored hash for shashanksingh9796@gmail.com: $2b$10$FJdfG/UK.gIMuc/vXVee9.QqfrL.I4VWJZPuooMAa6l8ivXl1MGju
+2025-08-15T11:25:40.612Z: [Auth] bcrypt.compare result for shashanksingh9796@gmail.com: true
+2025-08-15T11:25:40.615Z: [Auth] User logged in successfully: shashanksingh9796@gmail.com, ID: 688a595de62d567e6eabbeef
+2025-08-15T11:25:40.616Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODhhNTk1ZGU2MmQ1NjdlNmVhYmJlZWYiLCJlbWFpbCI6InNoYXNoYW5rc2luZ2g5Nzk2QGdtYWlsLmNvbSIsIm5hbWUiOiJQcmF0ZWVrIFNpbmdoIiwic3Vic2NyaXB0aW9uU3RhdHVzIjoiZnJlZSIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzU1MjU3MTQwLCJleHAiOjE3NTUzNDM1NDB9.2tgZKJJLnd4-LB_WcxMEU0k-IaW4nfS7MYN7fWlDhzM

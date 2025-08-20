@@ -1,0 +1,68 @@
+2025-08-15T17:01:09.359Z: [Auth] Login attempt for email: shashanksingh9796@gmail.com
+2025-08-15T17:01:09.412Z: [Auth] Incoming password: 1234abCD#
+2025-08-15T17:01:09.412Z: [Auth] Stored hash for shashanksingh9796@gmail.com: $2b$10$FJdfG/UK.gIMuc/vXVee9.QqfrL.I4VWJZPuooMAa6l8ivXl1MGju
+2025-08-15T17:01:09.530Z: [Auth] bcrypt.compare result for shashanksingh9796@gmail.com: true
+2025-08-15T17:01:09.532Z: [Auth] User logged in successfully: shashanksingh9796@gmail.com, ID: 688a595de62d567e6eabbeef
+2025-08-15T17:01:09.532Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODhhNTk1ZGU2MmQ1NjdlNmVhYmJlZWYiLCJlbWFpbCI6InNoYXNoYW5rc2luZ2g5Nzk2QGdtYWlsLmNvbSIsIm5hbWUiOiJQcmF0ZWVrIFNpbmdoIiwic3Vic2NyaXB0aW9uU3RhdHVzIjoiZnJlZSIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzU1Mjc3MjY5LCJleHAiOjE3NTUzNjM2Njl9.zKlTN1IxDeegHbvQhjGx1Tiedk9fxX39y68t2UO5Me0
+2025-08-18T11:19:49.671Z: [Auth] Login attempt for email: shashanksingh9796@gmail.com
+2025-08-18T11:19:50.104Z: [Auth] Stored hash for shashanksingh9796@gmail.com: $2b$10$FJdfG/UK.gIMuc/vXVee9.QqfrL.I4VWJZPuooMAa6l8ivXl1MGju
+2025-08-18T11:19:50.104Z: [Auth] Incoming password: 1234abCD#
+2025-08-18T11:19:50.226Z: [Auth] bcrypt.compare result for shashanksingh9796@gmail.com: true
+2025-08-18T11:19:50.232Z: [Auth] User logged in successfully: shashanksingh9796@gmail.com, ID: 688a595de62d567e6eabbeef
+2025-08-18T11:19:50.232Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODhhNTk1ZGU2MmQ1NjdlNmVhYmJlZWYiLCJlbWFpbCI6InNoYXNoYW5rc2luZ2g5Nzk2QGdtYWlsLmNvbSIsIm5hbWUiOiJQcmF0ZWVrIFNpbmdoIiwic3Vic2NyaXB0aW9uU3RhdHVzIjoiZnJlZSIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzU1NTE1OTkwLCJleHAiOjE3NTU2MDIzOTB9.fTcdlz_iOUMmK-fuFVT73b2kIaZM3_ykiUuNng8_QqE
+2025-08-18T11:19:59.962Z: [Auth] Login attempt for email: shashanksingh9796@gmail.com
+2025-08-18T11:20:00.009Z: [Auth] Stored hash for shashanksingh9796@gmail.com: $2b$10$FJdfG/UK.gIMuc/vXVee9.QqfrL.I4VWJZPuooMAa6l8ivXl1MGju
+2025-08-18T11:20:00.009Z: [Auth] Incoming password: 1234abCD#
+2025-08-18T11:20:00.119Z: [Auth] bcrypt.compare result for shashanksingh9796@gmail.com: true
+2025-08-18T11:20:00.121Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODhhNTk1ZGU2MmQ1NjdlNmVhYmJlZWYiLCJlbWFpbCI6InNoYXNoYW5rc2luZ2g5Nzk2QGdtYWlsLmNvbSIsIm5hbWUiOiJQcmF0ZWVrIFNpbmdoIiwic3Vic2NyaXB0aW9uU3RhdHVzIjoiZnJlZSIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzU1NTE2MDAwLCJleHAiOjE3NTU2MDI0MDB9.6cNqgfL2bvVdThtuyDYHk9bxTK-7AIWFeI3bBzPJHwQ
+2025-08-18T11:20:00.121Z: [Auth] User logged in successfully: shashanksingh9796@gmail.com, ID: 688a595de62d567e6eabbeef
+2025-08-18T11:20:46.412Z: [Auth] Login attempt for email: shashanksingh9796@gmail.com
+2025-08-18T11:20:46.468Z: [Auth] Incoming password: 1234abCD#
+2025-08-18T11:20:46.468Z: [Auth] Stored hash for shashanksingh9796@gmail.com: $2b$10$FJdfG/UK.gIMuc/vXVee9.QqfrL.I4VWJZPuooMAa6l8ivXl1MGju
+2025-08-18T11:20:46.576Z: [Auth] User logged in successfully: shashanksingh9796@gmail.com, ID: 688a595de62d567e6eabbeef
+2025-08-18T11:20:46.574Z: [Auth] bcrypt.compare result for shashanksingh9796@gmail.com: true
+2025-08-18T11:20:46.576Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODhhNTk1ZGU2MmQ1NjdlNmVhYmJlZWYiLCJlbWFpbCI6InNoYXNoYW5rc2luZ2g5Nzk2QGdtYWlsLmNvbSIsIm5hbWUiOiJQcmF0ZWVrIFNpbmdoIiwic3Vic2NyaXB0aW9uU3RhdHVzIjoiZnJlZSIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzU1NTE2MDQ2LCJleHAiOjE3NTU2MDI0NDZ9.RA8zESJ9uOA2FQqUAdvAtKbp1G78LMSavilcfJh3Yyw
+2025-08-18T12:38:50.456Z: [Auth] Login attempt for email: shashanksingh9796@gmail.com
+2025-08-18T12:38:50.517Z: [Auth] Stored hash for shashanksingh9796@gmail.com: $2b$10$FJdfG/UK.gIMuc/vXVee9.QqfrL.I4VWJZPuooMAa6l8ivXl1MGju
+2025-08-18T12:38:50.518Z: [Auth] Incoming password: 1234abCD#
+2025-08-18T12:38:50.637Z: [Auth] bcrypt.compare result for shashanksingh9796@gmail.com: true
+2025-08-18T12:38:50.642Z: [Auth] User logged in successfully: shashanksingh9796@gmail.com, ID: 688a595de62d567e6eabbeef
+2025-08-18T12:38:50.642Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODhhNTk1ZGU2MmQ1NjdlNmVhYmJlZWYiLCJlbWFpbCI6InNoYXNoYW5rc2luZ2g5Nzk2QGdtYWlsLmNvbSIsIm5hbWUiOiJQcmF0ZWVrIFNpbmdoIiwic3Vic2NyaXB0aW9uU3RhdHVzIjoiZnJlZSIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzU1NTIwNzMwLCJleHAiOjE3NTU2MDcxMzB9.GlSN9szMkYlxrlF4LYPrOX4AOx5wOp4c-NDNskv-9-g
+2025-08-19T17:22:26.904Z: [Auth] Login attempt for email: shashanksingh9796@gmail.com
+2025-08-19T17:22:27.006Z: [Auth] Stored hash for shashanksingh9796@gmail.com: $2b$10$FJdfG/UK.gIMuc/vXVee9.QqfrL.I4VWJZPuooMAa6l8ivXl1MGju
+2025-08-19T17:22:27.007Z: [Auth] Incoming password: 1234abCD#
+2025-08-19T17:22:27.295Z: [Auth] bcrypt.compare result for shashanksingh9796@gmail.com: true
+2025-08-19T17:22:27.300Z: [Auth] User logged in successfully: shashanksingh9796@gmail.com, ID: 688a595de62d567e6eabbeef
+2025-08-19T17:22:27.300Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODhhNTk1ZGU2MmQ1NjdlNmVhYmJlZWYiLCJlbWFpbCI6InNoYXNoYW5rc2luZ2g5Nzk2QGdtYWlsLmNvbSIsIm5hbWUiOiJQcmF0ZWVrIFNpbmdoIiwic3Vic2NyaXB0aW9uU3RhdHVzIjoiZnJlZSIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzU1NjI0MTQ3LCJleHAiOjE3NTU3MTA1NDd9.vWx0NvRpap49p3Ft12YJappM-RHpXVbPnA0-T_Tnu-o
+2025-08-20T11:36:16.218Z: [Auth] Login attempt for email: 
+2025-08-20T11:36:18.285Z: [Auth] Login attempt for email: 
+2025-08-20T11:36:19.045Z: [Auth] Login attempt for email: 
+2025-08-20T11:36:19.237Z: [Auth] Login attempt for email: 
+2025-08-20T11:36:19.429Z: [Auth] Login attempt for email: 
+2025-08-20T11:36:20.333Z: [Auth] Login attempt for email: 
+2025-08-20T11:36:20.845Z: [Auth] Login attempt for email: 
+2025-08-20T11:36:23.951Z: [Auth] Login attempt for email: 
+2025-08-20T11:36:24.541Z: [Auth] Login attempt for email: 
+2025-08-20T11:36:24.717Z: [Auth] Login attempt for email: 
+2025-08-20T11:36:24.893Z: [Auth] Login attempt for email: 
+2025-08-20T11:36:25.069Z: [Auth] Login attempt for email: 
+2025-08-20T11:36:25.293Z: [Auth] Login attempt for email: 
+2025-08-20T11:36:25.549Z: [Auth] Login attempt for email: 
+2025-08-20T11:36:25.797Z: [Auth] Login attempt for email: 
+2025-08-20T11:36:26.053Z: [Auth] Login attempt for email: 
+2025-08-20T11:36:31.135Z: [Auth] Login attempt for email: 
+2025-08-20T11:36:36.671Z: [Auth] Login attempt for email: 
+2025-08-20T11:36:40.141Z: [Auth] Login attempt for email: 
+2025-08-20T11:36:53.140Z: [Auth] Login attempt for email: 
+2025-08-20T11:45:40.064Z: [Auth] Login attempt for email: shashanksingh9796@gmail.com
+2025-08-20T11:45:40.118Z: [Auth] Stored hash for shashanksingh9796@gmail.com: $2b$10$FJdfG/UK.gIMuc/vXVee9.QqfrL.I4VWJZPuooMAa6l8ivXl1MGju
+2025-08-20T11:45:40.118Z: [Auth] Incoming password: 1234abCD#
+2025-08-20T11:45:40.282Z: [Auth] bcrypt.compare result for shashanksingh9796@gmail.com: true
+2025-08-20T11:45:40.285Z: [Auth] User logged in successfully: shashanksingh9796@gmail.com, ID: 688a595de62d567e6eabbeef
+2025-08-20T11:45:40.285Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODhhNTk1ZGU2MmQ1NjdlNmVhYmJlZWYiLCJlbWFpbCI6InNoYXNoYW5rc2luZ2g5Nzk2QGdtYWlsLmNvbSIsIm5hbWUiOiJQcmF0ZWVrIFNpbmdoIiwic3Vic2NyaXB0aW9uU3RhdHVzIjoiZnJlZSIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzU1NjkwMzQwLCJleHAiOjE3NTU3NzY3NDB9.spwcI-DLRSEsDDRLrdOkOWbQGDM0xxA2L6PW-cfT8WM
+2025-08-20T11:45:53.306Z: [Auth] Login attempt for email: shashanksingh9796@gmail.com
+2025-08-20T11:45:53.354Z: [Auth] Stored hash for shashanksingh9796@gmail.com: $2b$10$FJdfG/UK.gIMuc/vXVee9.QqfrL.I4VWJZPuooMAa6l8ivXl1MGju
+2025-08-20T11:45:53.354Z: [Auth] Incoming password: 1234abCD#
+2025-08-20T11:45:53.478Z: [Auth] bcrypt.compare result for shashanksingh9796@gmail.com: true
+2025-08-20T11:45:53.480Z: [Auth] JWT token generated: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODhhNTk1ZGU2MmQ1NjdlNmVhYmJlZWYiLCJlbWFpbCI6InNoYXNoYW5rc2luZ2g5Nzk2QGdtYWlsLmNvbSIsIm5hbWUiOiJQcmF0ZWVrIFNpbmdoIiwic3Vic2NyaXB0aW9uU3RhdHVzIjoiZnJlZSIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzU1NjkwMzUzLCJleHAiOjE3NTU3NzY3NTN9.msIzfye2oSN41NQnfSiqJ2MT_-IDpYFwD8Me1v8eacw
+2025-08-20T11:45:53.480Z: [Auth] User logged in successfully: shashanksingh9796@gmail.com, ID: 688a595de62d567e6eabbeef
